@@ -1,0 +1,2848 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>和声签 1.0 · HarmonyScore — 乐谱和声与曲式批注工作台</title>
+  <style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0px}.left-0{left:0px}.right-0{right:0px}.right-1{right:0.25rem}.top-0\.5{top:0.125rem}.z-10{z-index:10}.z-20{z-index:20}.z-50{z-index:50}.col-span-2{grid-column:span 2 / span 2}.col-span-3{grid-column:span 3 / span 3}.col-span-4{grid-column:span 4 / span 4}.mx-0\.5{margin-left:0.125rem;margin-right:0.125rem}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.-mt-3{margin-top:-0.75rem}.mb-0\.5{margin-bottom:0.125rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-2\.5{margin-bottom:0.625rem}.mb-3{margin-bottom:0.75rem}.mb-5{margin-bottom:1.25rem}.ml-auto{margin-left:auto}.mt-1{margin-top:0.25rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-2\.5{height:0.625rem}.h-4{height:1rem}.h-screen{height:100vh}.min-h-\[36px\]{min-height:36px}.min-h-\[62px\]{min-height:62px}.min-h-\[40px\]{min-height:40px}.w-1\/2{width:50%}.w-10{width:2.5rem}.w-16{width:4rem}.w-2\.5{width:0.625rem}.w-20{width:5rem}.w-4{width:1rem}.w-7{width:1.75rem}.w-\[340px\]{width:340px}.w-\[410px\]{width:410px}.w-full{width:100%}.w-px{width:1px}.max-w-lg{max-width:32rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:0.125rem}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.space-y-1 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.25rem * var(--tw-space-y-reverse))}.space-y-1\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.375rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.375rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.self-end{align-self:flex-end}.overflow-auto{overflow:auto}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:0.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-0{border-width:0px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-r{border-right-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-500{--tw-border-opacity:1;border-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.border-indigo-100{--tw-border-opacity:1;border-color:rgb(224 231 255 / var(--tw-border-opacity, 1))}.border-indigo-200{--tw-border-opacity:1;border-color:rgb(199 210 254 / var(--tw-border-opacity, 1))}.border-indigo-300{--tw-border-opacity:1;border-color:rgb(165 180 252 / var(--tw-border-opacity, 1))}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-300{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-blue-900{--tw-bg-opacity:1;background-color:rgb(30 58 138 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-600{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.bg-emerald-800{--tw-bg-opacity:1;background-color:rgb(6 95 70 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-indigo-50\/40{background-color:rgb(238 242 255 / 0.4)}.bg-indigo-50\/50{background-color:rgb(238 242 255 / 0.5)}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-red-800{--tw-bg-opacity:1;background-color:rgb(153 27 27 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-200{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.bg-slate-200\/70{background-color:rgb(226 232 240 / 0.7)}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-50\/70{background-color:rgb(248 250 252 / 0.7)}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-transparent{background-color:transparent}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.p-0{padding:0px}.p-0\.5{padding:0.125rem}.p-2{padding:0.5rem}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-0\.5{padding-left:0.125rem;padding-right:0.125rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.pb-1{padding-bottom:0.25rem}.pb-2{padding-bottom:0.5rem}.pr-2{padding-right:0.5rem}.pt-0\.5{padding-top:0.125rem}.pt-2{padding-top:0.5rem}.pt-2\.5{padding-top:0.625rem}.pt-4{padding-top:1rem}.text-center{text-align:center}.font-mono{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}.font-serif{font-family:ui-serif, Georgia, Cambria, "Times New Roman", Times, serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[8px\]{font-size:8px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-light{font-weight:300}.font-medium{font-weight:500}.font-semibold{font-weight:600}.leading-relaxed{line-height:1.625}.leading-normal{line-height:1.5}.tracking-tight{letter-spacing:-0.025em}.text-amber-700{--tw-text-opacity:1;color:rgb(180 83 9 / var(--tw-text-opacity, 1))}.text-blue-900{--tw-text-opacity:1;color:rgb(30 58 138 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-indigo-900{--tw-text-opacity:1;color:rgb(49 46 129 / var(--tw-text-opacity, 1))}.text-indigo-950{--tw-text-opacity:1;color:rgb(30 27 75 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.opacity-0{opacity:0}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-blue-900{--tw-ring-opacity:1;--tw-ring-color:rgb(30 58 138 / var(--tw-ring-opacity, 1))}.ring-offset-1{--tw-ring-offset-width:1px}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-amber-100:hover{--tw-bg-opacity:1;background-color:rgb(254 243 199 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-50:hover{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-700:hover{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-100:hover{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-50:hover{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-white:hover{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.hover\:text-emerald-800:hover{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.hover\:text-red-500:hover{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.hover\:text-slate-700:hover{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.hover\:text-red-400:hover{--tw-text-opacity:1;color:rgb(248 113 113 / var(--tw-text-opacity, 1))}.focus\:border-indigo-500:focus{--tw-border-opacity:1;border-color:rgb(99 102 241 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-indigo-500:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(99 102 241 / var(--tw-ring-opacity, 1))}.group:hover .group-hover\:opacity-100{opacity:1}</style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&family=STIX+Two+Text:ital,wght@0,500;0,700;1,500&display=swap');
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      user-select: none;
+    }
+
+    .harmony-font {
+      font-family: 'STIX Two Text', 'Times New Roman', 'Noto Serif SC', serif;
+      line-height: 1.05;
+    }
+
+    .harmony-root {
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .harmony-pre-acc {
+      font-size: 0.65em;
+      font-weight: 700;
+      align-self: flex-start;
+      margin-right: 0.02em;
+      line-height: 1;
+    }
+
+    .harmony-roman-inline {
+      font-size: 1em;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-left: 0.01em;
+    }
+
+    .harmony-classical-wrap {
+      display: inline-flex;
+      align-items: center;
+      vertical-align: middle;
+    }
+
+    .harmony-qual-sup {
+      font-size: 0.64em;
+      font-weight: 700;
+      align-self: flex-start;
+      margin-top: -0.12em;
+      margin-left: 0.02em;
+      line-height: 1;
+    }
+
+    .harmony-stack {
+      display: inline-flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-left: 0.04em;
+      font-size: 0.62em;
+      line-height: 0.92;
+      font-weight: 700;
+      min-height: 1.28em;
+    }
+
+    .harmony-stack-top,
+    .harmony-stack-bottom {
+      display: block;
+      min-height: 0.88em;
+      white-space: nowrap;
+    }
+
+    .harmony-pop-base {
+      font-weight: 700;
+      font-size: 0.92em;
+      margin-left: 0.01em;
+    }
+
+    .harmony-sec-dom {
+      display: inline-flex;
+      align-items: center;
+      position: relative;
+      line-height: 0.9;
+      padding: 0.08em 0;
+    }
+
+    .harmony-sec-num {
+      transform: translateY(-0.08em);
+      margin-right: -0.04em;
+    }
+
+    .harmony-sec-slash {
+      font-weight: 600;
+      font-size: 0.98em;
+      margin: 0;
+      opacity: 0.9;
+    }
+
+    .harmony-sec-den {
+      transform: translateY(0.09em);
+      margin-left: -0.04em;
+    }
+
+    .harmony-free-text {
+      font-family: 'Noto Serif SC', 'STIX Two Text', sans-serif;
+      font-weight: 600;
+      white-space: nowrap;
+      line-height: 1.2;
+    }
+
+    .harmony-seq {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.22em;
+    }
+    .harmony-seq-sep {
+      opacity: 0.75;
+      font-weight: 600;
+    }
+
+    .ann-item {
+      position: absolute;
+      cursor: grab;
+      padding: 1px 3px;
+      border-radius: 4px;
+      border: 1px solid transparent;
+      background-color: transparent;
+      z-index: 10;
+      transition: border-color 0.12s, background-color 0.12s;
+    }
+    .ann-item:hover {
+      border-color: rgba(148, 163, 184, 0.55);
+      background-color: rgba(248, 250, 252, 0.45);
+    }
+    .ann-item.selected {
+      border-color: #4f46e5;
+      background-color: rgba(238, 242, 255, 0.65);
+      z-index: 25;
+    }
+    .ann-item:active {
+      cursor: grabbing;
+    }
+
+    .ext-line-wrap {
+      display: inline-flex;
+      align-items: center;
+      position: relative;
+      height: 1.1em;
+    }
+    .ext-line-bar {
+      height: .089em;
+      background-color: currentColor;
+      margin-left: .22em;
+      position: relative;
+    }
+    .ext-line-hook {
+      width: .089em;
+      height: .33em;
+      background-color: currentColor;
+      position: absolute;
+      right: 0;
+      bottom: 0;
+    }
+    .ext-resize-handle {
+      width: 10px;
+      height: 10px;
+      border-radius: 9999px;
+      background-color: #4f46e5;
+      border: 2px solid #ffffff;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.3);
+      position: absolute;
+      right: -5px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: ew-resize;
+      opacity: 0;
+      transition: opacity 0.12s;
+    }
+    .ann-item:hover .ext-resize-handle,
+    .ann-item.selected .ext-resize-handle {
+      opacity: 1;
+    }
+
+    header>div:first-child{flex-wrap:wrap}
+    #pageControls button:disabled{opacity:.35;cursor:default}
+    #workspace{overflow-anchor:none}
+    #scoreContainer{flex:none;border:0;margin:auto auto 0;margin-top:0}
+    #workspace{justify-content:flex-start}
+    #editorPopover{max-height:90vh;overflow:auto}
+    .ann-item{white-space:nowrap;width:max-content;padding:.11em .22em;border:none;outline:1px solid transparent}
+    .ann-item.selected{outline-color:#4f46e5}
+    .hsbtn,#voicing select{padding:4px 7px;border:1px solid #cbd5e1;border-radius:6px;font-size:12px;background:white;color:#334155}
+    .hsbtn:hover:enabled{color:#4338ca;border-color:#818cf8}
+    .hsbtn:disabled{opacity:.45}
+    #voicing{background:#f5f7ff;border:1px solid #dce2fc;padding:10px;border-radius:10px;font-size:12px}
+    #voicing summary{cursor:pointer;font-weight:bold;color:#312e81}
+    #piano{display:block;width:100%;margin:8px 0}
+    #piano rect{cursor:pointer}
+    #saveStatus{font-size:11px;color:#047857}
+
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-800 h-screen flex flex-col overflow-hidden">
+
+  <!-- 顶部主工具栏 -->
+  <header class="bg-white border-b border-slate-200 px-3 py-2 flex flex-wrap items-center justify-between gap-2 shadow-sm z-20">
+    <div class="flex items-center gap-2">
+      <div class="flex items-center gap-1.5 pr-2 border-r border-slate-200">
+        <span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
+        <span class="font-bold text-slate-800 tracking-tight text-sm">和声签 1.0 <span class="text-xs text-slate-500">HarmonyScore</span></span>
+      </div>
+
+      <label class="cursor-pointer bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-medium px-2.5 py-1.5 rounded shadow-sm transition flex items-center gap-1">
+        <span>打开 PDF / 图片</span>
+        <input type="file" id="fileInput" accept=".pdf,image/*" class="hidden" />
+      </label>
+
+      <button type="button" id="loadDemoBtn" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-medium px-2.5 py-1.5 rounded transition">
+        示例谱面
+      </button>
+
+      <div class="h-4 w-px bg-slate-200 mx-0.5"></div>
+<button class="hsbtn" disabled id="back" title="⌘ / Ctrl Z">撤销</button>
+<button class="hsbtn" disabled id="forward" title="⌘ / Ctrl Shift Z">重做</button>
+<button class="hsbtn" disabled id="align">水平对齐</button>
+<button class="hsbtn" disabled id="space">等距</button><span id="saveStatus"></span>
+
+      <button type="button" id="saveJsonBtn" class="bg-white hover:bg-slate-50 border border-slate-300 text-slate-700 text-xs px-2 py-1.5 rounded transition">
+        存工程与词库(.json)
+      </button>
+      <label class="cursor-pointer bg-white hover:bg-slate-50 border border-slate-300 text-slate-700 text-xs px-2 py-1.5 rounded transition">
+        <span>读工程</span>
+        <input type="file" id="jsonInput" accept=".json" class="hidden" />
+      </label>
+      <button type="button" id="exportPdfBtn" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-medium px-2.5 py-1.5 rounded shadow-sm transition">
+        导出高清 PDF
+      </button>
+    </div>
+
+    <div class="flex items-center gap-2 flex-wrap">
+      <div class="flex items-center bg-slate-100 p-0.5 rounded border border-slate-200 text-xs">
+        <button type="button" data-system="spozobin" class="sys-btn px-2 py-1 rounded font-medium bg-white text-indigo-700 shadow-sm">斯波索宾 T/S/D</button>
+        <button type="button" data-system="roman" class="sys-btn px-2 py-1 rounded font-medium text-slate-600 hover:text-slate-900">罗马级数 I/IV/V</button>
+        <button type="button" data-system="pop" class="sys-btn px-2 py-1 rounded font-medium text-slate-600 hover:text-slate-900">实用和弦 Cm/C7</button>
+      </div>
+
+      <div class="flex items-center gap-1 bg-slate-50 px-2 py-1 rounded border border-slate-200" title="批注颜色">
+        <button type="button" data-color="#1e3a8a" class="color-btn w-4 h-4 rounded-full bg-blue-900 ring-2 ring-offset-1 ring-blue-900"></button>
+        <button type="button" data-color="#991b1b" class="color-btn w-4 h-4 rounded-full bg-red-800"></button>
+        <button type="button" data-color="#0f172a" class="color-btn w-4 h-4 rounded-full bg-slate-900"></button>
+        <button type="button" data-color="#065f46" class="color-btn w-4 h-4 rounded-full bg-emerald-800"></button>
+        <input type="color" id="customColorPicker" value="#1e3a8a" class="w-4 h-4 p-0 border-0 bg-transparent cursor-pointer" />
+      </div>
+
+      <div class="flex items-center gap-1 bg-slate-50 px-1.5 py-1 rounded border border-slate-200 text-xs" title="点选和弦后，按住 Alt + 滚轮也可直接缩放该和弦字号">
+        <span class="text-slate-500">字号</span>
+        <input type="number" id="fontSizeInput" value="18" min="8" max="72" class="w-10 text-center bg-white border border-slate-200 rounded py-0.5 text-xs font-medium" />
+      </div>
+
+      <button type="button" id="snapToggleBtn" class="px-2 py-1 rounded border text-xs font-medium transition bg-slate-100 border-slate-300 text-slate-600">
+        水平磁吸: 关
+      </button>
+
+      <div class="flex items-center gap-1 bg-slate-100 px-1.5 py-1 rounded border border-slate-200 text-xs" title="整页谱面缩放">
+        <button type="button" id="zoomOutBtn" class="px-1.5 hover:bg-white rounded font-bold">-</button>
+        <span id="zoomLabel" class="w-10 text-center font-mono">120%</span>
+        <button type="button" id="zoomInBtn" class="px-1.5 hover:bg-white rounded font-bold">+</button>
+      </div>
+
+      <div id="pageControls" class="hidden items-center gap-1 bg-slate-100 px-1.5 py-1 rounded border border-slate-200 text-xs">
+        <button type="button" id="prevPageBtn" title="上一页（Page Up）" aria-label="上一页" class="px-1.5 hover:bg-white rounded">◀</button>
+        <input id="pageNumber" aria-label="跳至页码" title="输入页码，按回车跳转" inputmode="numeric" class="w-10 text-center rounded border border-slate-200" value="1" />
+        <span id="pageLabel" class="px-1 font-mono">/ 1</span>
+        <button type="button" id="nextPageBtn" title="下一页（Page Down）" aria-label="下一页" class="px-1.5 hover:bg-white rounded">▶</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 第二栏：操作提示 -->
+  <div class="bg-slate-50 border-b border-slate-200 px-3 py-1.5 flex items-center justify-between gap-2 z-10 text-[11px] text-slate-500">
+    <div class="flex items-center gap-3 flex-wrap">
+      <span>🖱️ <b>单击谱面</b>录入（末尾加 <code class="bg-slate-200/70 px-1 rounded">---</code> 自动带持续线）· <b>双击标记</b>编辑 · <b>点选和弦后 Alt+滚轮</b>单独缩放字号</span>
+      <span>⌨️ Shift+单击多选 · Tab 连续录入 · <b>Ctrl+C</b> 复制，鼠标移至目标处按 <b>Ctrl+V</b> 粘贴 · <b>Delete</b> 删除</span>
+    </div>
+    <div id="clipboardToast" class="text-indigo-600 font-semibold opacity-0 transition-opacity">已复制标记，移动鼠标到目标位置按 Ctrl+V 粘贴</div>
+  </div>
+
+  <!-- 主体区 -->
+  <div class="flex-1 flex overflow-hidden">
+    <main id="workspace" class="flex-1 overflow-auto relative flex justify-center items-start p-6 bg-slate-200/70">
+      <div id="emptyState" class="my-auto max-w-lg w-full bg-white rounded-xl shadow-sm border border-slate-200 p-8 text-center">
+        <div class="w-16 h-16 rounded-full bg-indigo-50 text-indigo-600 flex items-center justify-center mx-auto mb-3 text-xl font-bold harmony-font">
+          T—
+        </div>
+        <h2 class="text-base font-bold text-slate-800 mb-1">拖拽 PDF 乐谱或乐谱图片到此处</h2>
+        <p class="text-xs text-slate-500 mb-5 leading-relaxed">
+          支持方位填空式自定义映射、可自由拉长的持续延长线（如输入 <code class="bg-slate-100 px-1 rounded">T---</code>），以及独立的曲式、乐句（<code class="bg-slate-100 px-1 rounded">A / B' / c1</code>）与小节区间（<code class="bg-slate-100 px-1 rounded">?-?</code>）标记
+        </p>
+        <div class="flex justify-center gap-3">
+          <label class="cursor-pointer bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-medium px-4 py-2 rounded-lg shadow-sm transition">
+            选择本地文件
+            <input type="file" id="emptyFileInput" accept=".pdf,image/*" class="hidden" />
+          </label>
+          <button type="button" id="emptyDemoBtn" class="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-medium px-4 py-2 rounded-lg transition">
+            加载示例谱面体验
+          </button>
+        </div>
+      </div>
+
+      <div id="scoreContainer" class="hidden relative bg-white shadow-lg border border-slate-300 select-none">
+        <canvas id="scoreCanvas" class="block"></canvas>
+        <div id="snapGuideLine" class="hidden absolute left-0 right-0 border-t border-dashed border-amber-500 pointer-events-none z-20"></div>
+        <div id="annotationsLayer" class="absolute inset-0 overflow-hidden"></div>
+      </div>
+    </main>
+
+    <!-- 右侧常驻栏 -->
+    <aside class="w-[340px] bg-white border-l border-slate-200 flex flex-col z-15 shadow-sm shrink-0">
+      <div class="p-2.5 border-b border-slate-200 flex items-center justify-between bg-slate-50/70">
+        <div class="flex items-center gap-1.5">
+          <span class="text-xs font-bold text-slate-700">📌 自定义映射与工具箱</span>
+          <span class="text-[10px] text-emerald-600 bg-emerald-50 px-1.5 py-0.5 rounded font-medium">本机词库</span>
+        </div>
+        <button type="button" id="stampModeBtn" class="px-2 py-0.5 rounded text-[11px] font-semibold border transition bg-white border-slate-300 text-slate-700 hover:bg-slate-100">
+          放置: 关
+        </button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto p-3 space-y-4">
+<details open id="voicing">
+  <summary>和弦排列示例</summary>
+  <div class="flex items-center gap-1 mt-2">
+    <select id="tonic" aria-label="主音"></select>
+    <select id="mode" aria-label="调式"><option value="major">大调</option><option value="minor">小调</option></select>
+    <button id="invert" class="hsbtn ml-auto">换排列</button><button id="listen" class="hsbtn">▶ 试听</button>
+    <button id="roll" class="hsbtn">分解</button>
+  </div>
+  <div id="steps" class="flex gap-1 mt-2 flex-wrap"></div>
+  <svg id="piano" viewBox="0 0 315 72" aria-label="点击琴键试听"></svg>
+  <div id="notes" aria-live="polite"></div>
+  <div id="theoryHint" style="color:#92400e;font-size:11px;line-height:1.55"></div>
+  <div class="text-[11px] text-slate-500 mt-1">橙色为低音，蓝色为上方声部。可点琴键试听，换排列保持低音。</div>
+</details>
+        <!-- 模块 1：空间方位填空式自定义映射 -->
+        <section class="bg-indigo-50/40 p-2.5 rounded-lg border border-indigo-100 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-bold text-indigo-950">1. 自定义和弦方位映射</span>
+            <span class="text-[10px] text-slate-400">按方位填空</span>
+          </div>
+
+          <input
+            type="text"
+            id="sideTriggerInput"
+            placeholder="输入触发口诀(如: 升F减减7 / 我的记号)..."
+            class="w-full border border-slate-300 focus:border-indigo-500 focus:outline-none rounded px-2 py-1 text-xs font-medium bg-white"
+          />
+
+          <div class="bg-white p-2.5 rounded-md border border-indigo-200 shadow-inner">
+            <div class="flex items-center justify-center gap-1">
+              <div class="flex flex-col gap-1 w-20">
+                <span class="text-[9px] text-slate-400 text-center">根音 / 功能</span>
+                <input type="text" id="sideBRoot" placeholder="♯F / D" class="w-full border border-slate-300 focus:border-indigo-500 rounded px-1.5 py-1.5 text-sm font-bold text-center harmony-font" />
+              </div>
+
+              <div class="flex flex-col gap-1 w-16">
+                <span class="text-[9px] text-slate-400 text-center">属性(基线)</span>
+                <input type="text" id="sideBAttr" placeholder="dim / m" class="w-full border border-slate-300 focus:border-indigo-500 rounded px-1 py-1.5 text-xs font-bold text-center harmony-font" />
+              </div>
+
+              <div class="flex flex-col gap-1 w-20">
+                <div class="grid grid-cols-2 gap-1">
+                  <div>
+                    <span class="block text-[8px] text-slate-400 text-center">符号上</span>
+                    <input type="text" id="sideBQualTop" placeholder="+/°" class="w-full border border-slate-300 focus:border-indigo-500 rounded px-0.5 py-0.5 text-[11px] font-bold text-center harmony-font" />
+                  </div>
+                  <div>
+                    <span class="block text-[8px] text-slate-400 text-center">转位上</span>
+                    <input type="text" id="sideBTop" placeholder="6" class="w-full border border-slate-300 focus:border-indigo-500 rounded px-0.5 py-0.5 text-[11px] font-bold text-center harmony-font" />
+                  </div>
+                </div>
+                <div class="grid grid-cols-2 gap-1">
+                  <div></div>
+                  <div>
+                    <input type="text" id="sideBBottom" placeholder="4" class="w-full border border-slate-300 focus:border-indigo-500 rounded px-0.5 py-0.5 text-[11px] font-bold text-center harmony-font" />
+                    <span class="block text-[8px] text-slate-400 text-center">转位下</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center self-end pb-1">
+                <span class="text-xl font-light text-slate-400 mx-0.5 -mt-3">/</span>
+                <div class="w-16 mt-2">
+                  <input type="text" id="sideBDen" placeholder="SII / G" class="w-full border border-slate-300 focus:border-indigo-500 rounded px-1 py-1 text-xs font-bold text-center harmony-font" />
+                  <span class="block text-[8px] text-slate-400 text-center">附属/低音</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between bg-white border border-slate-200 rounded px-2 py-1.5 min-h-[36px]">
+            <div class="flex items-center gap-1.5">
+              <span class="text-[10px] text-slate-400">预览:</span>
+              <div id="sideLivePreview" class="harmony-font text-base text-blue-900"></div>
+            </div>
+            <button type="button" id="sideSaveMapBtn" class="px-2.5 py-1 bg-indigo-600 hover:bg-indigo-700 text-white rounded text-[11px] font-semibold shadow-sm">
+              保存映射并固定
+            </button>
+          </div>
+        </section>
+
+        <!-- 模块 2：常用和弦与持续线 -->
+        <section class="space-y-2">
+          <div class="text-[11px] font-bold text-slate-700 flex items-center justify-between">
+            <span>2. 常用和弦与持续线（点击放置1次）</span>
+            <button type="button" id="resetFavsBtn" class="text-[10px] text-slate-400 hover:text-red-500 underline">恢复默认</button>
+          </div>
+          <div class="flex gap-1.5">
+            <button type="button" id="addPureLineBtn" class="flex-1 py-1.5 px-2 bg-slate-100 hover:bg-indigo-50 border border-slate-300 rounded text-xs font-medium text-slate-700 flex items-center justify-center gap-1">
+              <span>⎯⎯⎯| 独立持续线</span>
+            </button>
+            <button type="button" id="addTonicLineBtn" class="py-1.5 px-2.5 bg-slate-100 hover:bg-indigo-50 border border-slate-300 rounded text-xs font-bold harmony-font text-slate-700" title="放置带和弦的持续线，双击可任意修改和弦且保留持续线">
+              T ⎯⎯|
+            </button>
+          </div>
+          <div id="favoritesBar" class="grid grid-cols-3 gap-1.5"></div>
+        </section>
+
+        <!-- 用户自定义映射列表 -->
+        <section id="customMappingsSection" class="pt-2 border-t border-slate-100 hidden">
+          <div class="text-[11px] font-semibold text-indigo-700 mb-1.5">我的专属打字映射规则（打字直出）</div>
+          <div id="customMappingsList" class="space-y-1"></div>
+        </section>
+
+        <!-- 模块 3：独立曲式、自定义乐句与小节区间标记（?-?） -->
+        <section class="pt-2.5 border-t border-slate-200 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-[11px] font-bold text-slate-700">3. 曲式结构与乐句划分</span>
+            <div class="flex items-center gap-1 bg-slate-100 px-1.5 py-0.5 rounded border border-slate-200 text-[11px]">
+              <span class="text-slate-500">小节</span>
+              <input type="text" id="barStartInput" placeholder="1" class="w-7 text-center bg-white border border-slate-300 rounded py-0.2 text-[11px] font-mono" />
+              <span class="text-slate-400">-</span>
+              <input type="text" id="barEndInput" placeholder="8" class="w-7 text-center bg-white border border-slate-300 rounded py-0.2 text-[11px] font-mono" />
+            </div>
+          </div>
+
+          <div>
+            <div class="text-[10px] text-slate-400 mb-1">曲式 / 终止式术语（自动附带上方小节区间）</div>
+            <div class="flex flex-wrap gap-1">
+              <button type="button" data-form="引子" class="form-tag-btn px-2 py-0.5 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 rounded text-xs">引子</button>
+              <button type="button" data-form="呈示部" class="form-tag-btn px-2 py-0.5 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 rounded text-xs">呈示部</button>
+              <button type="button" data-form="主部" class="form-tag-btn px-2 py-0.5 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 rounded text-xs">主部</button>
+              <button type="button" data-form="连接部" class="form-tag-btn px-2 py-0.5 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 rounded text-xs">连接部</button>
+              <button type="button" data-form="副部" class="form-tag-btn px-2 py-0.5 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 rounded text-xs">副部</button>
+              <button type="button" data-form="结束部" class="form-tag-btn px-2 py-0.5 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 rounded text-xs">结束部</button>
+              <button type="button" data-form="展开部" class="form-tag-btn px-2 py-0.5 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 rounded text-xs">展开部</button>
+              <button type="button" data-form="再现部" class="form-tag-btn px-2 py-0.5 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 rounded text-xs">再现部</button>
+              <button type="button" data-form="尾声" class="form-tag-btn px-2 py-0.5 bg-slate-100 hover:bg-emerald-50 hover:text-emerald-800 border border-slate-200 rounded text-xs">尾声</button>
+              <button type="button" data-form="PAC" class="form-tag-btn px-2 py-0.5 bg-slate-100 hover:bg-indigo-50 border border-slate-200 rounded text-xs font-serif font-bold">PAC</button>
+              <button type="button" data-form="HC" class="form-tag-btn px-2 py-0.5 bg-slate-100 hover:bg-indigo-50 border border-slate-200 rounded text-xs font-serif font-bold">HC</button>
+              <button type="button" data-form="DC" class="form-tag-btn px-2 py-0.5 bg-slate-100 hover:bg-indigo-50 border border-slate-200 rounded text-xs font-serif font-bold">DC</button>
+            </div>
+          </div>
+
+          <div class="bg-slate-50 p-2 rounded border border-slate-200 space-y-1.5">
+            <div class="flex items-center justify-between">
+              <span class="text-[10px] text-slate-500 font-medium">乐段 / 乐句代号（自定义输入）</span>
+              <div class="flex gap-1 text-[10px]">
+                <button type="button" data-pchar="'" class="phrase-char-btn px-1.5 py-0.2 bg-white border border-slate-300 rounded font-bold hover:bg-indigo-50">'</button>
+                <button type="button" data-pchar="1" class="phrase-char-btn px-1.5 py-0.2 bg-white border border-slate-300 rounded font-bold hover:bg-indigo-50">1</button>
+                <button type="button" data-pchar="2" class="phrase-char-btn px-1.5 py-0.2 bg-white border border-slate-300 rounded font-bold hover:bg-indigo-50">2</button>
+              </div>
+            </div>
+            <div class="flex gap-1.5">
+              <input
+                type="text"
+                id="phraseCustomInput"
+                placeholder="如: A, B', c1, a2'..."
+                class="flex-1 border border-slate-300 focus:border-indigo-500 focus:outline-none rounded px-2 py-1 text-xs font-bold harmony-font bg-white"
+              />
+              <button type="button" id="placePhraseBtn" class="px-2.5 py-1 bg-emerald-600 hover:bg-emerald-700 text-white rounded text-xs font-semibold shrink-0">
+                放置乐句
+              </button>
+            </div>
+          </div>
+
+          <button type="button" id="placeBarsOnlyBtn" class="w-full py-1 px-2 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded text-[11px] text-slate-600 font-medium">
+            仅放置小节区间标签 (如 1 - 8)
+          </button>
+        </section>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 悬浮编辑器 -->
+  <div id="editorPopover" class="hidden fixed z-50 bg-white rounded-xl shadow-2xl border border-slate-300 w-[410px] p-3.5 text-xs">
+    <div class="flex items-center justify-between border-b border-slate-100 pb-2 mb-2.5">
+      <div class="flex gap-1 bg-slate-100 p-0.5 rounded">
+        <button type="button" id="tabSmartBtn" class="px-2.5 py-1 rounded font-semibold bg-white text-indigo-700 shadow-sm">文字转写</button>
+        <button type="button" id="tabGridBtn" class="px-2.5 py-1 rounded font-semibold text-slate-600 hover:text-slate-900">和弦拼装</button>
+      </div>
+      <div class="flex items-center gap-1.5">
+        <button type="button" id="favCurrentBtn" class="px-2 py-1 rounded border border-amber-200 bg-amber-50 hover:bg-amber-100 text-amber-700 font-medium">
+          ★ 固定
+        </button>
+        <button type="button" id="closePopoverBtn" class="text-slate-400 hover:text-slate-700 px-1 text-sm font-bold">✕</button>
+      </div>
+    </div>
+
+    <div class="bg-slate-50 border border-slate-200 rounded-lg py-3 px-3 mb-2.5 flex items-center justify-between min-h-[62px]">
+      <span class="text-[11px] text-slate-400">实时预览：</span>
+      <div id="livePreview" class="harmony-font text-2xl text-blue-900"></div>
+      <span id="previewTypeBadge" class="text-[10px] px-1.5 py-0.5 rounded bg-slate-200 text-slate-600">转写</span>
+    </div>
+
+    <div id="smartInputPanel">
+      <input
+        type="text"
+        id="smartTextInput"
+        placeholder="输入口诀(升F减减7 / TSVI / T---)或曲式文字(呈示部 1-16)..."
+        class="w-full border border-indigo-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none rounded-lg px-3 py-2 text-sm font-medium mb-2"
+        autocomplete="off"
+      />
+      <div class="flex flex-wrap gap-1 mb-2">
+        <button type="button" data-quick="升F减减7" class="quick-chip px-1.5 py-0.5 bg-slate-100 hover:bg-indigo-50 text-slate-700 rounded">升F减减7</button>
+        <button type="button" data-quick="升D增三" class="quick-chip px-1.5 py-0.5 bg-slate-100 hover:bg-indigo-50 text-slate-700 rounded">升D增三</button>
+        <button type="button" data-quick="降E大小7" class="quick-chip px-1.5 py-0.5 bg-slate-100 hover:bg-indigo-50 text-slate-700 rounded">降E大小7</button>
+        <button type="button" data-quick="TSVI" class="quick-chip px-1.5 py-0.5 bg-slate-100 hover:bg-indigo-50 text-slate-700 rounded">TSVI</button>
+        <button type="button" data-quick="二级属7" class="quick-chip px-1.5 py-0.5 bg-slate-100 hover:bg-indigo-50 text-slate-700 rounded">二级属7</button>
+        <button type="button" data-quick="T---" class="quick-chip px-1.5 py-0.5 bg-slate-100 hover:bg-indigo-50 text-slate-700 rounded">T---(持续线)</button>
+      </div>
+    </div>
+
+    <div id="gridInputPanel" class="hidden space-y-2 mb-2">
+      <div class="grid grid-cols-3 gap-1 bg-slate-100 p-0.5 rounded text-[11px]">
+        <button type="button" data-grid-sub="single" class="grid-sub-btn py-1 rounded font-medium bg-white text-indigo-700 shadow-sm">古典单和弦</button>
+        <button type="button" data-grid-sub="secDom" class="grid-sub-btn py-1 rounded font-medium text-slate-600">副属 / 副下属</button>
+        <button type="button" data-grid-sub="pop" class="grid-sub-btn py-1 rounded font-medium text-slate-600">实用和弦</button>
+      </div>
+
+      <div id="gridSingleBox" class="grid grid-cols-12 gap-1.5 items-center bg-slate-50 p-2 rounded border border-slate-200">
+        <div class="col-span-4">
+          <label class="block text-[10px] text-slate-500 mb-0.5">功能符号</label>
+          <input type="text" id="gridRootInput" placeholder="TS / S / t" class="w-full border border-slate-300 rounded px-2 py-1.5 text-sm font-bold harmony-font" />
+        </div>
+        <div class="col-span-4">
+          <label class="block text-[10px] text-slate-500 mb-0.5">级数(同基线)</label>
+          <input type="text" id="gridSubRomanInput" placeholder="如 II / VI" class="w-full border border-slate-300 rounded px-2 py-1.5 text-sm font-bold harmony-font" />
+        </div>
+        <div class="col-span-4 space-y-1">
+          <div>
+            <label class="block text-[10px] text-slate-500">右上角标</label>
+            <input type="text" id="gridTopInput" placeholder="如 6 / 2" class="w-full border border-slate-300 rounded px-1.5 py-0.5 text-xs font-bold harmony-font" />
+          </div>
+          <div>
+            <label class="block text-[10px] text-slate-500">右下角标</label>
+            <input type="text" id="gridBottomInput" placeholder="如 5 / 4" class="w-full border border-slate-300 rounded px-1.5 py-0.5 text-xs font-bold harmony-font" />
+          </div>
+        </div>
+      </div>
+
+      <div id="gridSecDomBox" class="hidden bg-slate-50 p-2.5 rounded border border-slate-200">
+        <div class="flex items-center gap-2">
+          <div class="flex-1">
+            <label class="block text-[10px] text-slate-500 mb-0.5">左上和弦 (如 D56 / S2)</label>
+            <input type="text" id="gridNumInput" placeholder="如 D56" class="w-full border border-slate-300 rounded px-2 py-1.5 text-sm font-bold harmony-font" />
+          </div>
+          <span class="text-xl font-bold text-slate-400 pt-4">/</span>
+          <div class="flex-1 mt-3">
+            <label class="block text-[10px] text-slate-500 mb-0.5">右下目标 (如 D / DTIII)</label>
+            <input type="text" id="gridDenInput" placeholder="如 SII" class="w-full border border-slate-300 rounded px-2 py-1.5 text-sm font-bold harmony-font" />
+          </div>
+        </div>
+      </div>
+
+      <div id="gridPopBox" class="hidden bg-slate-50 p-2 rounded border border-slate-200 space-y-2">
+        <div class="grid grid-cols-12 gap-1.5">
+          <div class="col-span-3">
+            <label class="block text-[10px] text-slate-500 mb-0.5">根音(升降前置)</label>
+            <input type="text" id="gridPopRootInput" placeholder="♯F / ♭E" class="w-full border border-slate-300 rounded px-1.5 py-1 text-xs font-bold harmony-font" />
+          </div>
+          <div class="col-span-2">
+            <label class="block text-[10px] text-slate-500 mb-0.5">属性(基线)</label>
+            <input type="text" id="gridPopAttrInput" placeholder="dim7" class="w-full border border-slate-300 rounded px-1.5 py-1 text-xs font-bold harmony-font" />
+          </div>
+          <div class="col-span-2">
+            <label class="block text-[10px] text-slate-500 mb-0.5">符号右上</label>
+            <input type="text" id="gridPopQualTopInput" placeholder="+ / °" class="w-full border border-slate-300 rounded px-1.5 py-1 text-xs font-bold harmony-font" />
+          </div>
+          <div class="col-span-2">
+            <label class="block text-[10px] text-slate-500 mb-0.5">转位上/下</label>
+            <div class="flex gap-0.5">
+              <input type="text" id="gridPopTopInput" placeholder="6" class="w-1/2 border border-slate-300 rounded px-0.5 py-1 text-xs font-bold text-center harmony-font" />
+              <input type="text" id="gridPopBottomInput" placeholder="4" class="w-1/2 border border-slate-300 rounded px-0.5 py-1 text-xs font-bold text-center harmony-font" />
+            </div>
+          </div>
+          <div class="col-span-3">
+            <label class="block text-[10px] text-slate-500 mb-0.5">转位低音</label>
+            <input type="text" id="gridPopBassInput" placeholder="可选 G" class="w-full border border-slate-300 rounded px-1.5 py-1 text-xs font-bold harmony-font" />
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1 pt-0.5">
+        <span class="text-[10px] text-slate-400">插入符号:</span>
+        <button type="button" data-sym="♭" class="sym-btn px-2 py-0.5 bg-slate-100 hover:bg-slate-200 rounded font-bold harmony-font">♭</button>
+        <button type="button" data-sym="♯" class="sym-btn px-2 py-0.5 bg-slate-100 hover:bg-slate-200 rounded font-bold harmony-font">♯</button>
+        <button type="button" data-sym="♮" class="sym-btn px-2 py-0.5 bg-slate-100 hover:bg-slate-200 rounded font-bold harmony-font">♮</button>
+        <button type="button" data-sym="°" class="sym-btn px-2 py-0.5 bg-slate-100 hover:bg-slate-200 rounded font-bold harmony-font">°</button>
+        <button type="button" data-sym="ø" class="sym-btn px-2 py-0.5 bg-slate-100 hover:bg-slate-200 rounded font-bold harmony-font">ø</button>
+        <button type="button" data-sym="+" class="sym-btn px-2 py-0.5 bg-slate-100 hover:bg-slate-200 rounded font-bold harmony-font">+</button>
+      </div>
+    </div>
+
+    <div class="flex items-center justify-between bg-indigo-50/50 border border-indigo-100 rounded px-2.5 py-1.5 mb-2">
+      <label class="flex items-center gap-1.5 cursor-pointer text-[11px] font-medium text-indigo-900">
+        <input type="checkbox" id="attachExtLineChk" class="rounded text-indigo-600 focus:ring-indigo-500" />
+        <span>附带右侧持续延长线（落版后拖圆点可拉长）</span>
+      </label>
+      <span id="extLenIndicator" class="text-[10px] text-slate-400 hidden">长度: 90px</span>
+    </div>
+
+    <div class="flex items-center justify-between pt-2 border-t border-slate-100">
+      <span class="text-[10px] text-slate-400">Enter 确认 · Tab 确认并右移一拍</span>
+      <div class="flex gap-1.5">
+        <button type="button" id="confirmNextBtn" class="px-2.5 py-1.5 bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-semibold rounded">
+          确认并右移 (Tab)
+        </button>
+        <button type="button" id="confirmBtn" class="px-3 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold rounded shadow-sm">
+          确定 (Enter)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    if (window.pdfjsLib) {
+      pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+    }
+
+    // ==================== 0. 标准化和弦映射词库 ====================
+    const CLASSICAL_DEGREE_DICT = {
+      "主": "T",
+      "一级": "T",
+      "二级": "SII",
+      "下属二": "SII",
+      "降二级": "bSII",
+      "那不勒斯": "N",
+      "三级": "DTIII",
+      "中音": "DTIII",
+      "四级": "S",
+      "下属": "S",
+      "五级": "D",
+      "属": "D",
+      "六级": "TSVI",
+      "下中音": "TSVI",
+      "七级": "DVII",
+      "导": "DVII",
+      "终止四六": "K46",
+      "重属": "D/D",
+      "重属导": "DVII/D",
+      "二级属": "D/SII",
+      "三级属": "D/DTIII",
+      "下属属": "D/S",
+      "六级属": "D/TSVI",
+      "六级导": "DVII/TSVI"
+    };
+
+    const ROMAN_DEGREE_DICT = {
+      "主": "I",
+      "一级": "I",
+      "二级": "ii",
+      "下属二": "ii",
+      "降二级": "bII",
+      "那不勒斯": "N",
+      "三级": "iii",
+      "中音": "iii",
+      "四级": "IV",
+      "下属": "IV",
+      "五级": "V",
+      "属": "V",
+      "六级": "vi",
+      "下中音": "vi",
+      "七级": "vii°",
+      "导": "vii°",
+      "终止四六": "I64",
+      "重属": "V/V",
+      "重属导": "vii°/V",
+      "二级属": "V/ii",
+      "三级属": "V/iii",
+      "下属属": "V/IV",
+      "六级属": "V/vi",
+      "六级导": "vii°/vi"
+    };
+
+    // 先匹配完整的目标级数与功能，再读取末尾的转位数字。
+    for(const [dict,large,small] of [[CLASSICAL_DEGREE_DICT,'S','s'],[ROMAN_DEGREE_DICT,'IV','iv']]){
+      for(const degree of ['一级','二级','三级','四级','五级','六级','七级','降二级']){
+        const target=dict[degree];
+        dict[degree+'下属']=dict[degree+'大下属']=large+'/'+target;
+        dict[degree+'小下属']=small+'/'+target;
+      }
+      dict['大下属']=large;
+      dict['小下属']=small;
+    }
+
+    const PRACTICAL_CHORD_BODY_DICT = {
+      "大":         { base: "",     qualTop: "" },
+      "大三":       { base: "",     qualTop: "" },
+      "小":         { base: "m",    qualTop: "" },
+      "小三":       { base: "m",    qualTop: "" },
+      "增":         { base: "aug",  qualTop: "" },
+      "增三":       { base: "aug",  qualTop: "" },
+      "减":         { base: "dim",  qualTop: "" },
+      "减三":       { base: "dim",  qualTop: "" },
+      "挂四":       { base: "sus4", qualTop: "" },
+      "挂4":        { base: "sus4", qualTop: "" },
+      "挂二":       { base: "sus2", qualTop: "" },
+      "挂2":        { base: "sus2", qualTop: "" },
+
+      "属七":       { base: "7",    qualTop: "" },
+      "属7":        { base: "7",    qualTop: "" },
+      "大小七":     { base: "7",    qualTop: "" },
+      "大小7":      { base: "7",    qualTop: "" },
+      "小七":       { base: "m7",   qualTop: "" },
+      "小7":        { base: "m7",   qualTop: "" },
+      "小小七":     { base: "m7",   qualTop: "" },
+      "小小7":      { base: "m7",   qualTop: "" },
+      "大七":       { base: "maj7", qualTop: "" },
+      "大7":        { base: "maj7", qualTop: "" },
+      "大大七":     { base: "maj7", qualTop: "" },
+      "大大7":      { base: "maj7", qualTop: "" },
+      "小大七":     { base: "mM7",  qualTop: "" },
+      "小大7":      { base: "mM7",  qualTop: "" },
+      "半减七":     { base: "m7",   qualTop: "♭5" },
+      "半减7":      { base: "m7",   qualTop: "♭5" },
+      "减小七":     { base: "m7",   qualTop: "♭5" },
+      "减小7":      { base: "m7",   qualTop: "♭5" },
+      "减七":       { base: "dim7", qualTop: "" },
+      "减7":        { base: "dim7", qualTop: "" },
+      "减减七":     { base: "dim7", qualTop: "" },
+      "减减7":      { base: "dim7", qualTop: "" },
+      "增七":       { base: "aug7", qualTop: "" },
+      "增7":        { base: "aug7", qualTop: "" },
+      "增小七":     { base: "aug7", qualTop: "" },
+      "增小7":      { base: "aug7", qualTop: "" },
+
+      "加二":       { base: "add2", qualTop: "" },
+      "加2":        { base: "add2", qualTop: "" },
+      "加二度大三": { base: "add2", qualTop: "" },
+      "加二度小三": { base: "m",    qualTop: "+2" },
+      "加六":       { base: "6",    qualTop: "" },
+      "加6":        { base: "6",    qualTop: "" },
+      "加六度大三": { base: "6",    qualTop: "" },
+      "加六度小三": { base: "m6",   qualTop: "" },
+      "加九":       { base: "add9", qualTop: "" },
+      "加9":        { base: "add9", qualTop: "" },
+
+      "九":         { base: "9",    qualTop: "" },
+      "大九":       { base: "maj9", qualTop: "" },
+      "小九":       { base: "m9",   qualTop: "" },
+      "十一":       { base: "11",   qualTop: "" },
+      "十三":       { base: "13",   qualTop: "" }
+    };
+
+    const FIGURED_BASS_STACK_DICT = {
+      "6":  { top: "6", bottom: "" },
+      "46": { top: "6", bottom: "4" },
+      "64": { top: "6", bottom: "4" },
+      "7":  { top: "7", bottom: "" },
+      "56": { top: "6", bottom: "5" },
+      "65": { top: "6", bottom: "5" },
+      "34": { top: "4", bottom: "3" },
+      "43": { top: "4", bottom: "3" },
+      "2":  { top: "2", bottom: "" },
+      "42": { top: "4", bottom: "2" }
+    };
+
+    const DEFAULT_FAVORITES = [
+      { model: { kind: 'single', preAcc: '', root: 'T', subRoman: '', top: '', bottom: '' } },
+      { model: { kind: 'single', preAcc: '', root: 'S', subRoman: 'II', top: '6', bottom: '' } },
+      { model: { kind: 'single', preAcc: '', root: 'S', subRoman: '', top: '6', bottom: '' } },
+      { model: { kind: 'single', preAcc: '', root: 'K', subRoman: '', top: '6', bottom: '4' } },
+      { model: { kind: 'single', preAcc: '', root: 'D', subRoman: '', top: '7', bottom: '' } },
+      { model: { kind: 'single', preAcc: '', root: 'TS', subRoman: 'VI', top: '', bottom: '' } },
+      { model: { kind: 'secDom', num: { preAcc: '', root: 'D', subRoman: '', top: '6', bottom: '5' }, den: { preAcc: '', root: 'D', subRoman: '', top: '', bottom: '' } } },
+      { model: { kind: 'secDom', num: { preAcc: '', root: 'D', subRoman: '', top: '7', bottom: '' }, den: { preAcc: '', root: 'S', subRoman: 'II', top: '', bottom: '' } } },
+      { model: { kind: 'pop', rootAcc: '♯', root: 'F', base: 'dim7', qualTop: '', top: '', bottom: '', bassAcc: '', bass: '' } },
+      { model: { kind: 'pop', rootAcc: '♯', root: 'D', base: 'aug', qualTop: '', top: '', bottom: '', bassAcc: '', bass: '' } },
+      { model: { kind: 'pop', rootAcc: '♭', root: 'E', base: '7', qualTop: '', top: '', bottom: '', bassAcc: '', bass: '' } },
+      { model: { kind: 'pop', rootAcc: '', root: 'C', base: 'm7', qualTop: '♭5', top: '', bottom: '', bassAcc: '', bass: '' } }
+    ];
+
+    const STORAGE_KEY_FAVS = 'harmony_score_favorites_v3';
+    const STORAGE_KEY_USER_MAPS = 'harmony_score_user_mappings_v3';
+
+    function loadSavedFavorites() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_FAVS);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) return parsed;
+        }
+      } catch (e) {}
+      return JSON.parse(JSON.stringify(DEFAULT_FAVORITES));
+    }
+
+    function loadSavedUserMappings() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_USER_MAPS);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') return parsed;
+        }
+      } catch (e) {}
+      return {};
+    }
+
+    function persistUserLibrary() {
+      try {
+        localStorage.setItem(STORAGE_KEY_FAVS, JSON.stringify(state.favorites));
+        localStorage.setItem(STORAGE_KEY_USER_MAPS, JSON.stringify(state.userMappings));
+      } catch (e) {}
+    }
+
+    // ==================== 1. 全局状态 ====================
+    const state = {
+      fileType: null,
+      pdfDoc: null,
+      pdfBytes: null,
+      imageObj: null,
+      currentPage: 1,
+      totalPages: 1,
+      scale: 1.2,
+      system: 'spozobin',
+      color: '#1e3a8a',
+      fontSize: 18,
+      snapEnabled: false,
+      stampMode: false,
+      pendingStampModel: null,
+      activeFavoriteIdx: -1,
+      annotations: [],
+      selectedId: null,
+      clipboardItem: null,
+      lastMouseNormPos: null,
+      editingId: null,
+      pendingPos: { nx: 0.2, ny: 0.2 },
+      favorites: loadSavedFavorites(),
+      userMappings: loadSavedUserMappings()
+    };
+    const $=id=>document.getElementById(id);
+    let picked=new Set(), past=[], future=[], snapshot='[]', lastChange='', lastTime=0;
+    let scoreKey='', sourceName='', loadId=0, paintId=0, painting=null, unsaved=false;
+    const selected=()=>state.annotations.filter(a=>a.page===state.currentPage && picked.has(a.id));
+    function closeEditor(){
+      if($('editorPopover').contains(document.activeElement))document.activeElement.blur();
+      $('editorPopover').classList.add('hidden');
+      state.editingId=null;
+      preview(selected()[0]?.model);
+    }
+    function clearSelection(){
+      picked.clear();state.selectedId=null;state.lastMouseNormPos=null;
+      closeEditor();updateSelectionVisualOnly();
+    }
+    function choose(item,extra=false){
+      if(!extra) picked.clear();
+      if(extra && picked.has(item.id)) picked.delete(item.id); else picked.add(item.id);
+      state.selectedId=[...picked].pop()||null;
+      $('fontSizeInput').value=item.fontSize;
+      updateSelectionVisualOnly();
+    }
+    function selectionInfo(){
+      const list=selected();
+      $('align').disabled=list.length<2;
+      $('space').disabled=list.length<3;
+      $('back').disabled=!past.length;$('forward').disabled=!future.length;
+      if($('editorPopover').classList.contains('hidden')) preview(list.find(a=>a.id===state.selectedId)?.model || state.pendingStampModel);
+    }
+    function bound(group,axis,delta){
+      return Math.max(-Math.min(...group.map(p=>p[axis])),Math.min(delta,1-Math.max(...group.map(p=>p[axis]))));
+    }
+    $('align').onclick=()=>{
+      const rows=selected(), y=rows.find(a=>a.id===state.selectedId).ny;
+      rows.forEach(a=>a.ny=y);renderAnnotations();
+    };
+    $('space').onclick=()=>{
+      const rows=selected().sort((a,b)=>a.nx-b.nx);
+      const step=(rows.at(-1).nx-rows[0].nx)/(rows.length-1);
+      rows.forEach((a,i)=>a.nx=rows[0].nx+i*step);renderAnnotations();
+    };
+    function saveDraft(){
+      if(!scoreKey)return;
+      try{
+        localStorage.setItem(scoreKey,JSON.stringify({annotations:state.annotations,key:$('tonic').value,mode:$('mode').value}));
+        $('saveStatus').textContent='已存本机';unsaved=false;
+      }catch{
+        $('saveStatus').textContent='本机保存失败，请存工程';unsaved=true;
+      }
+    }
+    function record(reason=''){
+      const next=JSON.stringify(state.annotations);
+      if(snapshot===next)return;
+      const now=Date.now();
+      if(!reason || lastChange!==reason || now-lastTime>350 || future.length){
+        past.push({data:snapshot,page:state.currentPage});
+        if(past.length>80)past.shift();
+      }
+      future=[];snapshot=next;lastTime=now;lastChange=reason;
+      saveDraft();$('back').disabled=false;$('forward').disabled=true;
+    }
+    // 翻页和导出前给尚未确认的输入一个明确的处理机会。
+    let initialEdit='', exportingDoc=null;
+    function pendingEdit(){
+      return !editorPopover.classList.contains('hidden') && initialEdit!==JSON.stringify(getComposedEditorModel());
+    }
+    function finishEntry(){
+      if(!pendingEdit())return true;
+      if(!confirm('当前标记还未确认。确定将它写入当前页并继续，取消则返回编辑。')){
+        if(currentEditorMode==='smart')smartTextInput.focus();
+        return false;
+      }
+      commitEditor(false);return true;
+    }
+    function travel(from,to){
+      if(pendingEdit()){alert('请先确认或关闭当前编辑框，再撤销或重做。');return}
+      if(!from.length)return;
+      const target=from.pop();
+      to.push({data:snapshot,page:target.page});
+      state.annotations=JSON.parse(snapshot=target.data);lastChange='';
+      saveDraft();go(target.page);
+    }
+    $('back').onclick=()=>travel(past,future);
+    $('forward').onclick=()=>travel(future,past);
+    window.addEventListener('beforeunload',e=>{if(unsaved||pendingEdit()){e.preventDefault();e.returnValue=''}});
+    function go(page,reset=page!==state.currentPage){
+      if(!Number.isInteger(page)||page<1||page>state.totalPages||!finishEntry()){
+        updatePageControls();return;
+      }
+      if(reset)workspace.scrollTo(0,0);
+      clearSelection();state.currentPage=page;updatePageControls();renderScorePage();
+    }
+    function download(blob,name){
+      const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+      a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+    }
+
+
+    // ==================== 2. 字典驱动解析引擎（根音升降号严格前置） ====================
+    function formatMusicAccidental(str) {
+      if (!str) return '';
+      return str.replace(/#/g, '♯').replace(/b/g, '♭');
+    }
+
+    function parseNoteParts(str) {
+      if (!str) return { acc: '', letter: '' };
+      const trimmed = str.trim();
+      const m = trimmed.match(/^(重升|重降|升|降|[#b♯♭x]{1,2})?([A-Ga-g])([#b♯♭x]{1,2})?$/);
+      if (!m) {
+        return { acc: '', letter: formatMusicAccidental(trimmed) };
+      }
+      const pre = m[1] || '';
+      const letter = m[2].toUpperCase();
+      const post = m[3] || '';
+
+      let acc = '';
+      const rawAcc = pre || post;
+      if (rawAcc === '升' || rawAcc === '#' || rawAcc === '♯') acc = '♯';
+      else if (rawAcc === '降' || rawAcc === 'b' || rawAcc === '♭') acc = '♭';
+      else if (rawAcc === '重升' || rawAcc === 'x' || rawAcc === '##' || rawAcc === '♯♯') acc = '♯♯';
+      else if (rawAcc === '重降' || rawAcc === 'bb' || rawAcc === '♭♭') acc = '♭♭';
+      else acc = formatMusicAccidental(rawAcc);
+
+      return { acc, letter };
+    }
+
+    function splitFiguredBass(digits) {
+      if (!digits) return { top: '', bottom: '' };
+      const clean = digits.trim();
+      if (FIGURED_BASS_STACK_DICT[clean]) {
+        return { ...FIGURED_BASS_STACK_DICT[clean] };
+      }
+      if (clean.length === 2 && /^\d{2}$/.test(clean)) {
+        const d1 = parseInt(clean[0], 10);
+        const d2 = parseInt(clean[1], 10);
+        return d1 >= d2 ? { top: clean[0], bottom: clean[1] } : { top: clean[1], bottom: clean[0] };
+      }
+      return { top: formatMusicAccidental(clean), bottom: '' };
+    }
+
+    // 仅在变化音后缀中把正负号解释为升降号，保留 C+ 和进行分隔符的含义。
+    function normalizeFigure(value){
+      return String(value||'').replace(/\s/g,'').replace(/⁹/g,'9').replace(/⁷/g,'7')
+        .replace(/[降b−－-]/g,'♭').replace(/[升#＋+]/g,'♯').replace(/（/g,'(').replace(/）/g,')');
+    }
+
+    function practicalAlteration(value){
+      const normalized=normalizeFigure(value);
+      const match=normalized.match(/^(?:\(([♭♯][359])\)|([♭♯][359]))$/);
+      return match ? match[1]||match[2] : '';
+    }
+
+    function tryParsePracticalChord(slashLeft, slashRight) {
+      const m = slashLeft.match(/^((?:重升|重降|升|降|[#b♯♭x]{1,2})?[A-Ga-g][#b♯♭x]{0,2})(.*)$/);
+      if (!m) return null;
+      const rootParts = parseNoteParts(m[1]);
+      if (!rootParts.letter || !/^[A-G]$/.test(rootParts.letter)) return null;
+      const rest = m[2].trim();
+      const bassParts = slashRight ? parseNoteParts(slashRight) : { acc: '', letter: '' };
+      if (slashRight && !/^[A-G]$/.test(bassParts.letter)) return null;
+
+      // 保留基础和弦的性质，在其原有音程上做半音变化。
+      const suffix=rest.match(/^(maj9|m9|9|maj7|M7|m7|7|大九|小九|九)\s*(.+)$/);
+      if(suffix){
+        const modifier=practicalAlteration(suffix[2]);
+        const base=PRACTICAL_CHORD_BODY_DICT[suffix[1]]?.base||suffix[1];
+        if(modifier && (base.endsWith('9')||!modifier.endsWith('9'))){
+          return {kind:'pop',rootAcc:rootParts.acc,root:rootParts.letter,base,
+            qualTop:/^[b♭−－-]5$/.test(suffix[2]) && base==='m7'?modifier:'('+modifier+')',top:'',bottom:'',bassAcc:bassParts.acc,bass:bassParts.letter};
+        }
+      }
+      const cnKeys = Object.keys(PRACTICAL_CHORD_BODY_DICT).sort((a, b) => b.length - a.length);
+      for (const key of cnKeys) {
+        if (rest.startsWith(key)) {
+          const tail = rest.slice(key.length).trim();
+          if (tail === '' || /^\d{1,2}$/.test(tail)) {
+            const spec = PRACTICAL_CHORD_BODY_DICT[key];
+            const stack = splitFiguredBass(tail);
+            return {
+              kind: 'pop',
+              rootAcc: rootParts.acc,
+              root: rootParts.letter,
+              base: spec.base,
+              qualTop: spec.qualTop,
+              top: stack.top,
+              bottom: stack.bottom,
+              bassAcc: bassParts.acc,
+              bass: bassParts.letter
+            };
+          }
+        }
+      }
+
+      const engMatch = rest.match(/^(maj13|maj11|maj9|m13|m11|m9|mM7|m7[b♭-]5|m[b♭-]5|maj7|M7|dim7|dim|aug7|aug|sus4|sus2|add9|add2|m7|m6|m|7|9|11|13|\+|°|o|ø)?(\d{1,2})?$/);
+      if (engMatch && (engMatch[1] || engMatch[2] || rest === '')) {
+        const q = engMatch[1] || '';
+        const inv = engMatch[2] || '';
+        const stack = splitFiguredBass(inv);
+
+        if (q === '+' || q === '°' || q === 'o' || q === 'ø') {
+          const sym = q === 'o' ? '°' : q;
+          return {
+            kind: 'pop',
+            rootAcc: rootParts.acc,
+            root: rootParts.letter,
+            base: '',
+            qualTop: sym,
+            top: stack.top,
+            bottom: stack.bottom,
+            bassAcc: bassParts.acc,
+            bass: bassParts.letter
+          };
+        }
+        if (/^m(7[b♭-]5|[b♭-]5)$/i.test(q)) {
+          return {
+            kind: 'pop',
+            rootAcc: rootParts.acc,
+            root: rootParts.letter,
+            base: q.includes('7') ? 'm7' : 'm',
+            qualTop: '♭5',
+            top: stack.top,
+            bottom: stack.bottom,
+            bassAcc: bassParts.acc,
+            bass: bassParts.letter
+          };
+        }
+        return {
+          kind: 'pop',
+          rootAcc: rootParts.acc,
+          root: rootParts.letter,
+          base: q,
+          qualTop: '',
+          top: stack.top,
+          bottom: stack.bottom,
+          bassAcc: bassParts.acc,
+          bass: bassParts.letter
+        };
+      }
+
+      return null;
+    }
+
+    // 变化音的数字按和弦根音计数，独立于调内音级及转位数字。
+    function readAlteredFigure(str){
+      const normalized=normalizeFigure(str);
+      const match=normalized.match(/^(65|56|43|34|42|[279])(?:\(([♭♯][23579])\)|([♭♯][23579]))$/);
+      if(!match)return;
+      const bottom=match[2]||match[3];
+      if(match[1]!=='9' && /[29]/.test(bottom))return;
+      return {top:match[1],bottom};
+    }
+
+    function parseSingleClassicalToken(token, system = state.system) {
+      let t = token.trim();
+      if (!t) return { preAcc: '', root: '', subRoman: '', top: '', bottom: '' };
+
+      const dict = system === 'roman' ? ROMAN_DEGREE_DICT : CLASSICAL_DEGREE_DICT;
+      const keys = Object.keys(dict).sort((a, b) => b.length - a.length);
+      for (const k of keys) {
+        if (t.startsWith(k) && !dict[k].includes('/')) {
+          t = dict[k] + t.slice(k.length).trim();
+          break;
+        }
+      }
+
+      if (t === '德6') t = 'Ger+6';
+      else if (t === '意6') t = 'It+6';
+      else if (t === '法43') t = 'Fr43';
+
+      let preAcc = '';
+      const preMatch = t.match(/^([b#♭♯♮])(.*)$/);
+      if (preMatch) {
+        preAcc = formatMusicAccidental(preMatch[1]);
+        t = preMatch[2];
+      }
+
+      const changed=t.match(/^([A-Za-z°ø]+)([2345679⁷⁹].+)$/);
+      if(changed){
+        const figure=readAlteredFigure(changed[2]);
+        if(figure)return {...parseSingleClassicalToken(changed[1],system),preAcc,...figure};
+      }
+      const funcRomanMatch = t.match(/^(TS|DT|ts|dt|[TSDtsd])(VII|VI|IV|III|II|I|V|vii|vi|iv|iii|ii|i|v)(.*)$/);
+      if (funcRomanMatch) {
+        const root = funcRomanMatch[1];
+        const subRoman = funcRomanMatch[2];
+        const digitsPart = funcRomanMatch[3] || '';
+        const { top, bottom } = splitFiguredBass(digitsPart);
+        return { preAcc, root, subRoman, top, bottom };
+      }
+
+      const match = t.match(/^([A-Za-z♭♯♮°ø+]+?)(\d{1,2}|[+♭♯]\d)?$/);
+      if (match) {
+        const root = formatMusicAccidental(match[1]);
+        const { top, bottom } = splitFiguredBass(match[2] || '');
+        return { preAcc, root, subRoman: '', top, bottom };
+      }
+      return { preAcc, root: formatMusicAccidental(t), subRoman: '', top: '', bottom: '' };
+    }
+
+    function parseSingleExpression(rawExpr, system = state.system) {
+      const raw = rawExpr.trim();
+      if (!raw) return { kind: 'single', preAcc: '', root: '', subRoman: '', top: '', bottom: '' };
+
+      if (Object.hasOwn(state.userMappings,raw)) {
+        return JSON.parse(JSON.stringify(state.userMappings[raw]));
+      }
+
+      const dict = system === 'roman' ? ROMAN_DEGREE_DICT : CLASSICAL_DEGREE_DICT;
+      const slashKeys = Object.keys(dict).filter(k => dict[k].includes('/')).sort((a, b) => b.length - a.length);
+      for (const k of slashKeys) {
+        if (raw.startsWith(k)) {
+          const tail = raw.slice(k.length).trim();
+          if (tail === '' || /^\d{1,2}$/.test(tail) || readAlteredFigure(tail)) {
+            const [numBase, denBase] = dict[k].split('/');
+            const numRaw = numBase + (k.endsWith('导') && !tail ? '7' : tail);
+            return {
+              kind: 'secDom',
+              num: parseSingleClassicalToken(numRaw, system),
+              den: parseSingleClassicalToken(denBase, system)
+            };
+          }
+        }
+      }
+
+
+      const [slashLeft, slashRight] = raw.split('/');
+      // D/d 在功能体系表示属功能，实用体系表示音名。带 m、maj 或根音升降号时仍按音名解析。
+      const functional = /^(?:D|d|S|T|K|N|I|V|IV|VI|VII)(?:\d{1,2})?$/.test(slashLeft) || (/^[Dd]/.test(slashLeft) && !!readAlteredFigure(slashLeft.slice(1)));
+      const functionalBass = /^(?:D|S|T|K|N|[TSD]*[ivIV]+)$/.test(slashRight);
+      if (raw.split('/').length > 2) return {kind:'text',text:raw};
+      if (system === 'pop' || !functional || (slashRight && !functionalBass)) {
+        const chord = tryParsePracticalChord(slashLeft, slashRight || '');
+        if (chord) return chord;
+      }
+
+      if (/[\u4e00-\u9fa5]/.test(raw.replace(/([2345679⁷⁹])\s*([（(]?)\s*[升降](?=[23579])/g,'$1$2')) && !Object.keys(dict).some(k => raw.startsWith(k)) && !/^(德6|意6|法43)$/.test(raw)) {
+        return { kind: 'text', text: raw };
+      }
+
+      if (raw.includes('/')) {
+        return {
+          kind: 'secDom',
+          num: parseSingleClassicalToken(slashLeft, system),
+          den: parseSingleClassicalToken(slashRight, system)
+        };
+      }
+
+      const single = parseSingleClassicalToken(raw, system);
+      return { kind: 'single', ...single };
+    }
+
+    function parseHarmonyInput(rawInput, system = state.system) {
+      const raw = (rawInput || '').trim();
+      if (!raw) return { kind: 'single', preAcc: '', root: '', subRoman: '', top: '', bottom: '' };
+
+      if (Object.hasOwn(state.userMappings,raw)) {
+        return JSON.parse(JSON.stringify(state.userMappings[raw]));
+      }
+
+      if (raw === '---' || raw === '——') {
+        return { kind: 'extLine', head: null, lengthPx: 90 };
+      }
+      if (raw.endsWith('---') && raw.length > 3) {
+        const headRaw = raw.slice(0, -3).trim();
+        return {
+          kind: 'extLine',
+          head: parseHarmonyInput(headRaw, system),
+          lengthPx: 90
+        };
+      }
+
+      if (/\s+-\s+|→|->/.test(raw)) {
+        let prefix = '';
+        let suffix = '';
+        let body = raw;
+        if (body.startsWith('(') && body.endsWith(')')) {
+          prefix = '('; suffix = ')'; body = body.slice(1, -1).trim();
+        } else if (body.startsWith('[') && body.endsWith(']')) {
+          prefix = '['; suffix = ']'; body = body.slice(1, -1).trim();
+        }
+        const sep = body.includes('→') ? '→' : body.includes('->') ? '→' : '—';
+        const parts = body.split(/\s+-\s+|→|->/).map(p => parseSingleExpression(p, system));
+        return { kind: 'seq', prefix, suffix, sep, items: parts };
+      }
+
+      return parseSingleExpression(raw, system);
+    }
+
+    // ==================== 3. DOM 渲染引擎 ====================
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+    }
+
+    function renderSingleClassicalHTML(part) {
+      const altered=readAlteredFigure((part.top||'')+(part.bottom||''));
+      if(altered?.top.length===2){
+        const stack=splitFiguredBass(altered.top);
+        return '<span class="harmony-classical-wrap">'+renderSingleClassicalHTML({...part,...stack})+
+          '<span style="font-size:.8em;font-weight:bold">('+altered.bottom+')</span></span>';
+      }
+      const hasStack = part.top || part.bottom;
+      return `
+        <span class="harmony-classical-wrap">
+          ${part.preAcc ? `<span class="harmony-pre-acc">${escapeHtml(part.preAcc)}</span>` : ''}
+          <span class="harmony-root">${escapeHtml(part.root)}</span>
+          ${part.subRoman ? `<span class="harmony-roman-inline">${escapeHtml(part.subRoman)}</span>` : ''}
+          ${
+            altered ? `<sup style="font-size:.65em;align-self:flex-start;position:static;line-height:1;font-weight:bold">${altered.top}</sup><span style="font-size:.8em;font-weight:bold">(${altered.bottom})</span>` :
+            hasStack
+              ? `<span class="harmony-stack">
+                   <span class="harmony-stack-top">${escapeHtml(part.top || '')}</span>
+                   <span class="harmony-stack-bottom">${escapeHtml(part.bottom || '')}</span>
+                 </span>`
+              : ''
+          }
+        </span>
+      `;
+    }
+
+    // 早期版本把 S2-7 等输入整串存入 root，读取时兼容，不改写工程。
+    function restoreLegacyFigure(model){
+      // 旧版把“三级下属2”拆成 DTIII 和文字上标“下属2”。
+      if(model?.kind==='single' && !model.bottom && !model.preAcc){
+        const raw=(model.root||'')+(model.subRoman||'')+(model.top||'');
+        const old=raw.match(/^(T|SII|DTIII|S|D|TSVI|DVII|I|ii|iii|IV|V|vi|vii°)([大小]?)下属(.*)$/);
+        if(old && (/^\d{0,2}$/.test(old[3])||readAlteredFigure(old[3]))){
+          const roman=/^[IViv]/.test(old[1]);
+          const prefix=roman?(old[2]==='小'?'iv':'IV'):(old[2]==='小'?'s':'S');
+          return {kind:'secDom',num:parseSingleClassicalToken(prefix+old[3]),den:parseSingleClassicalToken(old[1])};
+        }
+      }
+      if(model?.kind!=='single'||model.bottom||!/[降升#b♭♯+＋−－-]7[)）]?$/.test((model.root||'')+(model.top||'')))return model;
+      const token=parseSingleClassicalToken(singlePartToPlain(model));
+      return token.bottom && (Object.hasOwn(degreesMap,token.root+token.subRoman)||/^[ivIV]+[°ø+]?$/.test(token.root))
+        ?{kind:'single',...token}:model;
+    }
+
+    function renderHarmonyModelHTML(model, scale = 1) {
+      model=restoreLegacyFigure(model);
+      if (!model) return '';
+      if (model.kind === 'extLine') {
+        const w = Math.max(20, model.lengthPx || 90) * scale;
+        const headHtml = model.head ? renderHarmonyModelHTML(model.head, scale) : '';
+        return `
+          <span class="ext-line-wrap">
+            ${headHtml}
+            <span class="ext-line-bar" style="width:${w}px">
+              <span class="ext-line-hook"></span>
+            </span>
+            <span class="ext-resize-handle" title="按住左右拖动拉长/缩短持续线"></span>
+          </span>
+        `;
+      }
+      if (model.kind === 'text') {
+        return `<span class="harmony-free-text">${escapeHtml(model.text)}</span>`;
+      }
+      if (model.kind === 'seq') {
+        const inner = model.items.map(it => renderHarmonyModelHTML(it, scale)).join(`<span class="harmony-seq-sep">${escapeHtml(model.sep || '—')}</span>`);
+        return `<span class="harmony-seq">${model.prefix ? `<span>${escapeHtml(model.prefix)}</span>` : ''}${inner}${model.suffix ? `<span>${escapeHtml(model.suffix)}</span>` : ''}</span>`;
+      }
+      if (model.kind === 'secDom') {
+        return `
+          <span class="harmony-sec-dom">
+            <span class="harmony-sec-num">${renderSingleClassicalHTML(model.num)}</span>
+            <span class="harmony-sec-slash">/</span>
+            <span class="harmony-sec-den">${renderSingleClassicalHTML(model.den)}</span>
+          </span>
+        `;
+      }
+      if (model.kind === 'pop') {
+        let rAcc = model.rootAcc || '';
+        let rLet = model.root || '';
+        if (!rAcc && /^[A-G][♯♭#b]+$/.test(rLet)) {
+          const p = parseNoteParts(rLet);
+          rAcc = p.acc;
+          rLet = p.letter;
+        }
+        const baseText = model.base || '';
+        const qualTopText = model.qualTop || '';
+        const topText = model.top || '';
+        const bottomText = model.bottom || '';
+        const hasStack = topText || bottomText;
+        const chordCore = `
+          <span class="harmony-classical-wrap">
+            ${rAcc ? `<span class="harmony-pre-acc">${escapeHtml(rAcc)}</span>` : ''}<span class="harmony-root">${escapeHtml(rLet)}</span>${
+              baseText ? `<span class="harmony-pop-base">${escapeHtml(baseText)}</span>` : ''
+            }${
+              qualTopText ? `<span class="harmony-qual-sup">${escapeHtml(qualTopText)}</span>` : ''
+            }${
+              hasStack
+                ? `<span class="harmony-stack">
+                     <span class="harmony-stack-top">${escapeHtml(topText)}</span>
+                     <span class="harmony-stack-bottom">${escapeHtml(bottomText)}</span>
+                   </span>`
+                : ''
+            }
+          </span>
+        `;
+        if (!model.bass) return chordCore;
+        let bAcc = model.bassAcc || '';
+        let bLet = model.bass || '';
+        if (!bAcc && /^[A-G][♯♭#b]+$/.test(bLet)) {
+          const bp = parseNoteParts(bLet);
+          bAcc = bp.acc;
+          bLet = bp.letter;
+        }
+        return `
+          <span class="harmony-sec-dom">
+            <span class="harmony-sec-num">${chordCore}</span>
+            <span class="harmony-sec-slash">/</span>
+            <span class="harmony-sec-den">
+              <span class="harmony-classical-wrap" style="font-size:0.88em">
+                ${bAcc ? `<span class="harmony-pre-acc">${escapeHtml(bAcc)}</span>` : ''}<span class="harmony-root">${escapeHtml(bLet)}</span>
+              </span>
+            </span>
+          </span>
+        `;
+      }
+      return renderSingleClassicalHTML(model);
+    }
+
+    // ==================== 4. 乐谱加载、渲染与全局 Alt+滚轮 缩放点选和弦 ====================
+    const scoreCanvas = document.getElementById('scoreCanvas');
+    const ctx = scoreCanvas.getContext('2d');
+    const scoreContainer = document.getElementById('scoreContainer');
+    const emptyState = document.getElementById('emptyState');
+    const annotationsLayer = document.getElementById('annotationsLayer');
+    const workspace = document.getElementById('workspace');
+
+    async function handleFileUpload(file){
+      if(!file)return;
+      const id=++loadId;
+      try{
+        const bytes=await file.arrayBuffer();
+        const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),n=>n.toString(16).padStart(2,'0')).join('');
+        let next;
+        if(file.type==='application/pdf'||/\.pdf$/i.test(file.name)){
+          if(!window.pdfjsLib)throw Error('请联网载入 PDF 组件后重试');
+          const doc=await pdfjsLib.getDocument({data:bytes.slice(0)}).promise;
+          await doc.getPage(1);
+          next={fileType:'pdf',pdfDoc:doc,pdfBytes:bytes,totalPages:doc.numPages};
+        }else{
+          const url=URL.createObjectURL(file),img=new Image();
+          try{img.src=url;await img.decode()}finally{URL.revokeObjectURL(url)}
+          next={fileType:'image',imageObj:img};
+        }
+        if(id===loadId)openScore(next,hash,file.name);
+      }catch(e){if(id===loadId)alert('打开失败，原谱保留。'+e.message)}
+    }
+    function loadDemoScore(){++loadId;openScore({fileType:'demo'},'demo','示例谱面')}
+    function openScore(next,hash,name){
+      if(!finishEntry()){next.pdfDoc?.destroy();return}
+      if(unsaved&&!confirm('还有未保存的批注，确定切换乐谱？'))return;
+      const key='harmony29:'+hash;
+      let draft=null;
+      try{
+        draft=JSON.parse(localStorage.getItem(key));
+        if(draft)validate(draft,next.totalPages||1);
+      }catch{draft=null;if(!confirm('无法读取本机草稿。是否继续打开空白谱面？'))return}
+      painting?.cancel();if(state.pdfDoc!==exportingDoc)state.pdfDoc?.destroy();
+      scoreKey=key;sourceName=name;unsaved=false;
+      Object.assign(state,{pdfBytes:null,pdfDoc:null,imageObj:null,totalPages:1,clipboardItem:null,
+        annotations:draft?.annotations||[]},next);
+      $('tonic').value=draft?.key||'C';$('mode').value=draft?.mode||'major';
+      past=[];future=[];snapshot=JSON.stringify(state.annotations);lastChange='';
+      $('saveStatus').textContent=draft?'已恢复草稿':'';
+      toggleStampMode(false);go(1,true);
+    }
+
+
+    function applyZoom(newScale) {
+      state.scale = Math.max(0.5, Math.min(2.5, +newScale.toFixed(2)));
+      document.getElementById('zoomLabel').textContent = `${Math.round(state.scale * 100)}%`;
+      if (state.fileType) renderScorePage();
+    }
+
+    // 全局拦截 Alt + 鼠标滚轮：彻底禁止浏览器缩放整个网页，严格只缩放当前点选的和弦字号
+    window.addEventListener('wheel', (e) => {
+      if (!e.altKey) return;
+      e.preventDefault();
+      e.stopPropagation();
+
+      if (!state.selectedId) return;
+      const item = state.annotations.find(a => a.id === state.selectedId);
+      if (!item) return;
+
+      const step = e.deltaY < 0 ? 1.5 : -1.5;
+      item.fontSize = Math.max(8, Math.min(72, +(item.fontSize + step).toFixed(1)));
+      state.fontSize = Math.round(item.fontSize);
+      document.getElementById('fontSizeInput').value = state.fontSize;
+      record("size");
+
+      const domEl = annotationsLayer.querySelector(`[data-id="${item.id}"]`);
+      if (domEl) {
+        domEl.style.fontSize = `${item.fontSize * state.scale}px`;
+      }
+    }, { passive: false, capture: true });
+
+    async function renderScorePage(){
+      const id=++paintId, scale=state.scale;
+      painting?.cancel();painting=null;
+      annotationsLayer.style.pointerEvents='none';annotationsLayer.replaceChildren();
+      scoreContainer.setAttribute('aria-busy','true');
+      scoreCanvas.style.opacity='.35';
+      try{
+        let w,h;
+        const surface=document.createElement('canvas');
+        if(state.fileType==='pdf'){
+          const page=await state.pdfDoc.getPage(state.currentPage);
+          if(id!==paintId)return;
+          const viewport=page.getViewport({scale:scale*1.5});
+          w=viewport.width/1.5;h=viewport.height/1.5;
+          surface.width=viewport.width;surface.height=viewport.height;
+          painting=page.render({canvasContext:surface.getContext('2d'),viewport});
+          await painting.promise;
+          if(id!==paintId)return;
+          painting=null;
+        }else{
+          w=(state.imageObj?.naturalWidth||820)*scale;h=(state.imageObj?.naturalHeight||1060)*scale;
+          surface.width=w;surface.height=h;
+          if(state.imageObj)surface.getContext('2d').drawImage(state.imageObj,0,0,w,h);
+          else drawDemoStaff(surface.getContext('2d'),w,h,scale);
+        }
+        emptyState.classList.add('hidden');scoreContainer.classList.remove('hidden');
+        scoreCanvas.width=surface.width;scoreCanvas.height=surface.height;ctx.drawImage(surface,0,0);
+        for(const el of [scoreCanvas,scoreContainer]){el.style.width=w+'px';el.style.height=h+'px'}
+        scoreContainer.removeAttribute('aria-busy');scoreCanvas.style.opacity='';
+        annotationsLayer.style.pointerEvents='';renderAnnotations();
+      }catch(e){
+        if(id!==paintId||e.name==='RenderingCancelledException')return;
+        painting=null;scoreContainer.removeAttribute('aria-busy');
+        scoreCanvas.style.opacity='0';
+        alert('第 '+state.currentPage+' 页绘制失败，请重新翻页或缩小后重试。'+e.message);
+      }
+    }
+
+
+    function drawDemoStaff(c, w, h, s) {
+      c.fillStyle = '#ffffff';
+      c.fillRect(0, 0, w, h);
+      c.fillStyle = '#1e293b';
+      c.font = `bold ${20 * s}px "STIX Two Text", serif`;
+      c.textAlign = 'center';
+      c.fillText('和声与曲式分析工作台 (点选和弦后 Alt+滚轮 单独缩放字号)', w / 2, 65 * s);
+
+      const systemsY = [140, 340, 540, 740];
+      systemsY.forEach((baseY, idx) => {
+        const left = 65 * s;
+        const right = w - 65 * s;
+        [0, 65].forEach(offset => {
+          for (let line = 0; line < 5; line++) {
+            const y = (baseY + offset + line * 8) * s;
+            c.beginPath();
+            c.moveTo(left, y);
+            c.lineTo(right, y);
+            c.strokeStyle = '#334155';
+            c.lineWidth = 1 * s;
+            c.stroke();
+          }
+        });
+        const bars = 4;
+        for (let b = 0; b <= bars; b++) {
+          const x = left + ((right - left) / bars) * b;
+          c.beginPath();
+          c.moveTo(x, baseY * s);
+          c.lineTo(x, (baseY + 97) * s);
+          c.strokeStyle = '#0f172a';
+          c.lineWidth = (b === 0 || b === bars ? 1.8 : 1) * s;
+          c.stroke();
+        }
+        c.fillStyle = '#94a3b8';
+        c.font = `${11 * s}px sans-serif`;
+        c.textAlign = 'left';
+        c.fillText(`第 ${idx * 4 + 1} - ${idx * 4 + 4} 小节`, left, (baseY - 10) * s);
+      });
+    }
+
+    function updatePageControls() {
+      const pc = document.getElementById('pageControls');
+      if (state.totalPages > 1) {
+        pc.classList.remove('hidden');
+        pc.classList.add('flex');
+        $('pageNumber').value=state.currentPage;
+        $('pageLabel').textContent='/ '+state.totalPages;
+        $('prevPageBtn').disabled=state.currentPage===1;
+        $('nextPageBtn').disabled=state.currentPage===state.totalPages;
+      } else {
+        pc.classList.add('hidden');
+        pc.classList.remove('flex');
+      }
+    }
+
+    // ==================== 5. 批注渲染、拖拽、持续线拉长与双击编辑 ====================
+    function updateSelectionVisualOnly() {
+      if(!state.selectedId) picked.clear(); selectionInfo();
+      document.querySelectorAll('.ann-item').forEach(node => {
+        if (picked.has(node.dataset.id)) {
+          node.classList.add('selected');
+        } else {
+          node.classList.remove('selected');
+        }
+      });
+    }
+
+    function renderAnnotations() {
+      record();
+      if(state.selectedId && !picked.has(state.selectedId)) picked=new Set([state.selectedId]);
+      if(!state.selectedId) picked.clear();
+      selectionInfo();
+      annotationsLayer.innerHTML = '';
+      const pageItems = state.annotations.filter(a => a.page === state.currentPage);
+      const cw = scoreContainer.clientWidth;
+      const ch = scoreContainer.clientHeight;
+
+      pageItems.forEach(item => {
+        const el = document.createElement('div');
+        el.dataset.id = item.id;
+        el.className = `harmony-font ann-item ${picked.has(item.id) ? 'selected' : ''}`;
+        el.style.left = `${item.nx * cw}px`;
+        el.style.top = `${item.ny * ch}px`;
+        el.style.color = item.color;
+        el.style.fontSize = `${item.fontSize * state.scale}px`;
+        el.innerHTML = renderHarmonyModelHTML(item.model, state.scale);
+
+        // 持续线右侧手柄拉长/缩短
+        const resizeHandle = el.querySelector('.ext-resize-handle');
+        if (resizeHandle && item.model.kind === 'extLine') {
+          resizeHandle.addEventListener('mousedown', (e) => {
+            e.stopPropagation();
+            e.preventDefault();
+            choose(item);
+            updateSelectionVisualOnly();
+            const startX = e.clientX;
+            const origLen = item.model.lengthPx || 90;
+            const barEl = el.querySelector('.ext-line-bar');
+
+            const onResizeMove = (mEvt) => {
+              const dx = (mEvt.clientX - startX) / state.scale;
+              const nextLen = Math.max(20, Math.min(800, Math.round(origLen + dx)));
+              item.model.lengthPx = nextLen;
+              if (barEl) barEl.style.width = `${nextLen * state.scale}px`;
+            };
+            const onResizeUp = () => {
+              record();
+              window.removeEventListener('mousemove', onResizeMove);
+              window.removeEventListener('mouseup', onResizeUp);
+            };
+            window.addEventListener('mousemove', onResizeMove);
+            window.addEventListener('mouseup', onResizeUp);
+          });
+        }
+
+        // 自由拖拽与点选
+        el.addEventListener('mousedown', (e) => {
+          if (e.button !== 0) return;
+          if (e.target.classList.contains('ext-resize-handle')) return;
+          e.stopPropagation();
+          if(!editorPopover.classList.contains('hidden')) closeEditor();
+          if(e.shiftKey || e.metaKey || e.ctrlKey){choose(item,true);return}
+          if(!picked.has(item.id)) choose(item);
+          const group = selected().map(p=>[p,p.nx,p.ny,annotationsLayer.querySelector('[data-id="'+p.id+'"]')]);
+
+          const currentW = scoreContainer.clientWidth;
+          const currentH = scoreContainer.clientHeight;
+          const startX = e.clientX;
+          const startY = e.clientY;
+          const origNx = item.nx;
+          const origNy = item.ny;
+          const snapLine = document.getElementById('snapGuideLine');
+
+          const onMouseMove = (moveEvt) => {
+            const dx = (moveEvt.clientX - startX) / currentW;
+            const dy = (moveEvt.clientY - startY) / currentH;
+            let nextNx = Math.max(0, Math.min(0.98, origNx + dx));
+            let nextNy = Math.max(0, Math.min(0.98, origNy + dy));
+
+            const shouldSnap = state.snapEnabled || moveEvt.shiftKey;
+            if (shouldSnap) {
+              const threshold = 6 / currentH;
+              const peer = state.annotations.find(
+                p => p.page === state.currentPage && !picked.has(p.id) && Math.abs(p.ny - nextNy) < threshold
+              );
+              if (peer) {
+                nextNy = peer.ny;
+                snapLine.style.top = `${peer.ny * currentH + (item.fontSize * state.scale) * 0.6}px`;
+                snapLine.classList.remove('hidden');
+              } else {
+                snapLine.classList.add('hidden');
+              }
+            } else {
+              snapLine.classList.add('hidden');
+            }
+            const gx=bound(group,1,nextNx-origNx), gy=bound(group,2,nextNy-origNy);
+            for(const [p,x,y,node] of group){
+              p.nx=x+gx;p.ny=y+gy;
+              node.style.left=p.nx*currentW+'px';node.style.top=p.ny*currentH+'px';
+            }
+          };
+
+          const onMouseUp = () => {
+            record();
+            snapLine.classList.add('hidden');
+            window.removeEventListener('mousemove', onMouseMove);
+            window.removeEventListener('mouseup', onMouseUp);
+          };
+
+          window.addEventListener('mousemove', onMouseMove);
+          window.addEventListener('mouseup', onMouseUp);
+        });
+
+        el.addEventListener('click', (e) => {
+          e.stopPropagation();
+        });
+
+        el.addEventListener('dblclick', (e) => {
+          e.stopPropagation();
+          e.preventDefault();
+          openEditorForEdit(item, e.clientX, e.clientY);
+        });
+
+        annotationsLayer.appendChild(el);
+      });
+    }
+
+    // ==================== 6. 画布单击落点 ====================
+    annotationsLayer.addEventListener('mousemove', (e) => {
+      const rect = scoreContainer.getBoundingClientRect();
+      if (rect.width > 0 && rect.height > 0) {
+        state.lastMouseNormPos = {
+          nx: Math.max(0, Math.min(0.96, (e.clientX - rect.left) / rect.width)),
+          ny: Math.max(0, Math.min(0.96, (e.clientY - rect.top) / rect.height))
+        };
+      }
+    });
+
+    annotationsLayer.addEventListener('click', (e) => {
+      if (e.target !== annotationsLayer) return;
+      const rect = scoreContainer.getBoundingClientRect();
+      const nx = (e.clientX - rect.left) / rect.width;
+      const ny = (e.clientY - rect.top) / rect.height;
+      state.lastMouseNormPos = { nx, ny };
+
+      if (state.stampMode && state.pendingStampModel) {
+        const newItem = {
+          id: 'ann_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+          page: state.currentPage,
+          nx,
+          ny,
+          model: JSON.parse(JSON.stringify(state.pendingStampModel)),
+          color: state.color,
+          fontSize: state.fontSize
+        };
+        state.annotations.push(newItem);
+        state.selectedId = newItem.id;
+        toggleStampMode(false);
+        renderAnnotations();
+        return;
+      }
+
+      state.selectedId = null;
+      updateSelectionVisualOnly();
+      openEditorForCreate(nx, ny, e.clientX, e.clientY);
+    });
+
+    // ==================== 7. 悬浮编辑器 ====================
+    const editorPopover = document.getElementById('editorPopover');
+    const smartTextInput = document.getElementById('smartTextInput');
+    const livePreview = document.getElementById('livePreview');
+    const previewTypeBadge = document.getElementById('previewTypeBadge');
+    const attachExtLineChk = document.getElementById('attachExtLineChk');
+    const extLenIndicator = document.getElementById('extLenIndicator');
+
+    let currentEditorMode = 'smart';
+    let currentGridSub = 'single';
+    let currentBaseChordModel = { kind: 'single', preAcc: '', root: '', subRoman: '', top: '', bottom: '' };
+    let currentExtLengthPx = 90;
+
+    function getComposedEditorModel() {
+      if (attachExtLineChk.checked) {
+        const isHeadEmpty =
+          !currentBaseChordModel ||
+          (currentBaseChordModel.kind === 'single' && !currentBaseChordModel.root && !currentBaseChordModel.subRoman) ||
+          (currentBaseChordModel.kind === 'pop' && !currentBaseChordModel.root) ||
+          (currentBaseChordModel.kind === 'secDom' && !currentBaseChordModel.num.root && !currentBaseChordModel.den.root);
+        return {
+          kind: 'extLine',
+          head: isHeadEmpty ? null : JSON.parse(JSON.stringify(currentBaseChordModel)),
+          lengthPx: currentExtLengthPx
+        };
+      }
+      return JSON.parse(JSON.stringify(currentBaseChordModel));
+    }
+
+    function isAppliedSubdominant(model){
+      if(model?.kind!=='secDom')return false;
+      const u=model.num;
+      return !u.subRoman && ['S','s','IV','iv'].includes(u.root);
+    }
+
+    function refreshEditorPreview() {
+      const fullModel = getComposedEditorModel();
+      preview(fullModel);
+      livePreview.style.color = state.color;
+      livePreview.innerHTML = renderHarmonyModelHTML(fullModel, 1) || '<span class="text-slate-300 text-sm">等待输入...</span>';
+      extLenIndicator.classList.toggle('hidden', !attachExtLineChk.checked);
+      extLenIndicator.textContent = `线长: ${currentExtLengthPx}px`;
+
+      const badgeMap = {
+        single: '古典和弦',
+        secDom: isAppliedSubdominant(fullModel) ? '副下属和弦' : '副属(左上/右下)',
+        pop: '实用和弦',
+        seq: '和声进行',
+        text: '文字/曲式',
+        extLine: '和弦 + 持续线'
+      };
+      previewTypeBadge.textContent = badgeMap[fullModel.kind] || '转写';
+    }
+
+    attachExtLineChk.addEventListener('change', ()=>{autoLine=false;refreshEditorPreview()});
+
+    function switchEditorTab(mode) {
+      currentEditorMode = mode;
+      const smartPanel = document.getElementById('smartInputPanel');
+      const gridPanel = document.getElementById('gridInputPanel');
+      const tabSmart = document.getElementById('tabSmartBtn');
+      const tabGrid = document.getElementById('tabGridBtn');
+
+      smartPanel.classList.toggle('hidden', mode !== 'smart');
+      gridPanel.classList.toggle('hidden', mode !== 'grid');
+
+      tabSmart.className = mode === 'smart' ? 'px-2.5 py-1 rounded font-semibold bg-white text-indigo-700 shadow-sm' : 'px-2.5 py-1 rounded font-semibold text-slate-600 hover:text-slate-900';
+      tabGrid.className = mode === 'grid' ? 'px-2.5 py-1 rounded font-semibold bg-white text-indigo-700 shadow-sm' : 'px-2.5 py-1 rounded font-semibold text-slate-600 hover:text-slate-900';
+
+      if (mode === 'smart') smartTextInput.focus();
+      else $(({single:'gridRootInput',secDom:'gridNumInput',pop:'gridPopRootInput'})[currentGridSub]).focus();
+      refreshEditorPreview();
+    }
+
+    function switchGridSub(sub) {
+      currentGridSub = sub;
+      document.querySelectorAll('.grid-sub-btn').forEach(btn => {
+        const active = btn.dataset.gridSub === sub;
+        btn.className = active
+          ? 'grid-sub-btn py-1 rounded font-medium bg-white text-indigo-700 shadow-sm'
+          : 'grid-sub-btn py-1 rounded font-medium text-slate-600';
+      });
+      document.getElementById('gridSingleBox').classList.toggle('hidden', sub !== 'single');
+      document.getElementById('gridSecDomBox').classList.toggle('hidden', sub !== 'secDom');
+      document.getElementById('gridPopBox').classList.toggle('hidden', sub !== 'pop');
+
+    }
+
+    function syncModelFromGrid() {
+      if (currentGridSub === 'single') {
+        const rawFunc = document.getElementById('gridRootInput').value.trim();
+        let preAcc = '';
+        let root = rawFunc;
+        const preMatch = rawFunc.match(/^([b#♭♯♮])(.*)$/);
+        if (preMatch) {
+          preAcc = formatMusicAccidental(preMatch[1]);
+          root = preMatch[2];
+        }
+        const subRoman = document.getElementById('gridSubRomanInput').value.trim();
+        const top = formatMusicAccidental(document.getElementById('gridTopInput').value.trim());
+        const bottom = formatMusicAccidental(document.getElementById('gridBottomInput').value.trim());
+        currentBaseChordModel = { kind: 'single', preAcc, root, subRoman, top, bottom };
+      } else if (currentGridSub === 'secDom') {
+        const numRaw = document.getElementById('gridNumInput').value.trim();
+        const denRaw = document.getElementById('gridDenInput').value.trim();
+        currentBaseChordModel = {
+          kind: 'secDom',
+          num: parseSingleClassicalToken(numRaw),
+          den: parseSingleClassicalToken(denRaw)
+        };
+      } else if (currentGridSub === 'pop') {
+        const rawRootField = document.getElementById('gridPopRootInput').value.trim();
+        const rParts = parseNoteParts(rawRootField);
+        const base = formatMusicAccidental(document.getElementById('gridPopAttrInput').value.trim());
+        const qualTop = formatMusicAccidental(document.getElementById('gridPopQualTopInput').value.trim());
+        const top = formatMusicAccidental(document.getElementById('gridPopTopInput').value.trim());
+        const bottom = formatMusicAccidental(document.getElementById('gridPopBottomInput').value.trim());
+        const bassRaw = document.getElementById('gridPopBassInput').value.trim();
+        const bParts = bassRaw ? parseNoteParts(bassRaw) : { acc: '', letter: '' };
+        currentBaseChordModel = {
+          kind: 'pop',
+          rootAcc: rParts.acc,
+          root: rParts.letter,
+          base,
+          qualTop,
+          top,
+          bottom,
+          bassAcc: bParts.acc,
+          bass: bParts.letter
+        };
+      }
+      smartTextInput.value = modelToPlainString(currentBaseChordModel);
+      refreshEditorPreview();
+    }
+
+    function singlePartToPlain(p) {
+      if (!p) return '';
+      const altered=readAlteredFigure((p.top||'')+(p.bottom||''));
+      if(altered)return `${p.preAcc||''}${p.root}${p.subRoman||''}${altered.top}(${altered.bottom})`;
+      return `${p.preAcc || ''}${p.root || ''}${p.subRoman || ''}${p.bottom || ''}${p.top || ''}`;
+    }
+
+    function modelToPlainString(model) {
+      model=restoreLegacyFigure(model);
+      if (!model) return '';
+      if (model.kind === 'extLine') {
+        return model.head ? modelToPlainString(model.head) : '';
+      }
+      if (model.kind === 'text') return model.text || '';
+      if (model.kind === 'seq') {
+        return `${model.prefix || ''}${model.items.map(modelToPlainString).join(model.sep==='→'?' → ':' - ')}${model.suffix || ''}`;
+      }
+      if (model.kind === 'single') {
+        return singlePartToPlain(model);
+      }
+      if (model.kind === 'secDom') {
+        return `${singlePartToPlain(model.num)}/${singlePartToPlain(model.den)}`;
+      }
+      if (model.kind === 'pop') {
+        const rStr = `${model.rootAcc || ''}${model.root || ''}`;
+        const bStr = model.bass ? `/${model.bassAcc || ''}${model.bass}` : '';
+        return `${rStr}${model.base || ''}${model.qualTop || ''}${model.bottom || ''}${model.top || ''}${bStr}`;
+      }
+      return '';
+    }
+
+    function populateGridFieldsFromBaseModel(m) {
+      document.getElementById('gridRootInput').value = '';
+      document.getElementById('gridSubRomanInput').value = '';
+      document.getElementById('gridTopInput').value = '';
+      document.getElementById('gridBottomInput').value = '';
+      document.getElementById('gridNumInput').value = '';
+      document.getElementById('gridDenInput').value = '';
+      document.getElementById('gridPopRootInput').value = '';
+      document.getElementById('gridPopAttrInput').value = '';
+      document.getElementById('gridPopQualTopInput').value = '';
+      document.getElementById('gridPopTopInput').value = '';
+      document.getElementById('gridPopBottomInput').value = '';
+      document.getElementById('gridPopBassInput').value = '';
+
+      if (!m) return;
+      if (m.kind === 'single') {
+        switchGridSub('single');
+        document.getElementById('gridRootInput').value = `${m.preAcc || ''}${m.root || ''}`;
+        document.getElementById('gridSubRomanInput').value = m.subRoman || '';
+        document.getElementById('gridTopInput').value = m.top || '';
+        document.getElementById('gridBottomInput').value = m.bottom || '';
+      } else if (m.kind === 'secDom') {
+        switchGridSub('secDom');
+        document.getElementById('gridNumInput').value = singlePartToPlain(m.num);
+        document.getElementById('gridDenInput').value = singlePartToPlain(m.den);
+      } else if (m.kind === 'pop') {
+        switchGridSub('pop');
+        document.getElementById('gridPopRootInput').value = `${m.rootAcc || ''}${m.root || ''}`;
+        document.getElementById('gridPopAttrInput').value = m.base || '';
+        document.getElementById('gridPopQualTopInput').value = m.qualTop || '';
+        document.getElementById('gridPopTopInput').value = m.top || '';
+        document.getElementById('gridPopBottomInput').value = m.bottom || '';
+        document.getElementById('gridPopBassInput').value = `${m.bassAcc || ''}${m.bass || ''}`;
+      }
+    }
+
+    function positionPopover(clientX, clientY) {
+      editorPopover.classList.remove('hidden');
+      const popW = 410;
+      const popH=Math.max(editorPopover.offsetHeight,395);
+      const left=Math.max(8,Math.min(workspace.getBoundingClientRect().right-popW-12,clientX-40));
+      const top=Math.max(8,Math.min(innerHeight-popH-12,clientY+14));
+      editorPopover.style.left = `${left}px`;
+      editorPopover.style.top = `${top}px`;
+    }
+
+    function openEditorForCreate(nx, ny, clientX, clientY) {
+      switchGridSub('single');
+      state.editingId = null;
+      autoLine=false;
+      state.pendingPos = { nx, ny };
+      attachExtLineChk.checked = false;
+      currentExtLengthPx = 90;
+      currentBaseChordModel = { kind: 'single', preAcc: '', root: '', subRoman: '', top: '', bottom: '' };
+      smartTextInput.value = '';
+      populateGridFieldsFromBaseModel(null);
+      initialEdit=JSON.stringify(getComposedEditorModel());
+      positionPopover(clientX, clientY);
+      switchEditorTab('smart');
+    }
+
+    function openEditorForEdit(item, clientX, clientY) {
+      choose(item);
+      state.editingId = item.id;
+      autoLine=false;
+      state.pendingPos = { nx: item.nx, ny: item.ny };
+      const rawModel = restoreLegacyFigure(item.model);
+
+      if (rawModel.kind === 'extLine') {
+        attachExtLineChk.checked = true;
+        currentExtLengthPx = rawModel.lengthPx || 90;
+        currentBaseChordModel = rawModel.head
+          ? JSON.parse(JSON.stringify(rawModel.head))
+          : { kind: 'single', preAcc: '', root: '', subRoman: '', top: '', bottom: '' };
+      } else {
+        attachExtLineChk.checked = false;
+        currentExtLengthPx = 90;
+        currentBaseChordModel = JSON.parse(JSON.stringify(rawModel));
+      }
+
+      initialEdit=JSON.stringify(getComposedEditorModel());
+      smartTextInput.value = modelToPlainString(currentBaseChordModel);
+      populateGridFieldsFromBaseModel(currentBaseChordModel);
+      positionPopover(clientX, clientY);
+
+      if (currentBaseChordModel.kind === 'secDom' || currentBaseChordModel.kind === 'pop') {
+        switchEditorTab('grid');
+      } else {
+        switchEditorTab('smart');
+        smartTextInput.select();
+      }
+    }
+
+    function commitEditor(advanceNext = false) {
+      const finalModel = getComposedEditorModel();
+      const isEmpty =
+        (finalModel.kind === 'single' && !finalModel.root && !finalModel.subRoman && !finalModel.top && !finalModel.bottom) ||
+        (finalModel.kind === 'secDom' && !finalModel.num.root && !finalModel.den.root) ||
+        (finalModel.kind === 'pop' && !finalModel.root) ||
+        (finalModel.kind === 'text' && !finalModel.text) ||
+        (finalModel.kind === 'seq' && (!finalModel.items || finalModel.items.length === 0));
+
+      if (isEmpty) {
+        closeEditor();
+        return;
+      }
+
+      if (state.editingId) {
+        const target = state.annotations.find(a => a.id === state.editingId);
+        if (target) {
+          target.model = finalModel;
+
+        }
+      } else {
+        const newItem = {
+          id: 'ann_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+          page: state.currentPage,
+          nx: state.pendingPos.nx,
+          ny: state.pendingPos.ny,
+          model: finalModel,
+          color: state.color,
+          fontSize: state.fontSize
+        };
+        state.annotations.push(newItem);
+        state.selectedId = newItem.id;
+      }
+
+      renderAnnotations();
+
+      if (advanceNext) {
+        const nextNx=state.pendingPos.nx+.08; if(nextNx>.98){closeEditor();return} clearSelection();
+        const rect = scoreContainer.getBoundingClientRect();
+        openEditorForCreate(nextNx, state.pendingPos.ny, rect.left + nextNx * rect.width, rect.top + state.pendingPos.ny * rect.height);
+      } else {
+        closeEditor();
+      }
+    }
+
+    // ==================== 8. 右侧方位填空工坊、持续线与自定义乐句/曲式模块 ====================
+    let sideDraftModel = null;
+    const sideTriggerInput = document.getElementById('sideTriggerInput');
+    const sideLivePreview = document.getElementById('sideLivePreview');
+
+    function buildSideSpatialModel() {
+      const rawRoot = document.getElementById('sideBRoot').value.trim();
+      const rawAttr = document.getElementById('sideBAttr').value.trim();
+      const qualTop = formatMusicAccidental(document.getElementById('sideBQualTop').value.trim());
+      const top = formatMusicAccidental(document.getElementById('sideBTop').value.trim());
+      const bottom = formatMusicAccidental(document.getElementById('sideBBottom').value.trim());
+      const denRaw = document.getElementById('sideBDen').value.trim();
+
+      if (!rawRoot && !rawAttr && !qualTop && !top && !bottom && !denRaw) return null;
+
+      const isClassical = /^(TS|DT|ts|dt|[TSDtsdKkNnIiVv])/.test(rawRoot) && !rawAttr && !qualTop;
+      if (isClassical) {
+        const numUnit = { preAcc: '', root: formatMusicAccidental(rawRoot), subRoman: '', top, bottom };
+        if (denRaw) {
+          return { kind: 'secDom', num: numUnit, den: parseSingleClassicalToken(denRaw) };
+        }
+        return { kind: 'single', ...numUnit };
+      } else {
+        const rParts = parseNoteParts(rawRoot);
+        const base = formatMusicAccidental(rawAttr);
+        const bParts = denRaw ? parseNoteParts(denRaw) : { acc: '', letter: '' };
+        return {
+          kind: 'pop',
+          rootAcc: rParts.acc,
+          root: rParts.letter,
+          base,
+          qualTop,
+          top,
+          bottom,
+          bassAcc: bParts.acc,
+          bass: bParts.letter
+        };
+      }
+    }
+
+    function updateSidePreview() {
+      const spatialModel = buildSideSpatialModel();
+      const triggerVal = sideTriggerInput.value.trim();
+
+      if (spatialModel) {
+        sideDraftModel = spatialModel;
+      } else if (triggerVal) {
+        sideDraftModel = parseHarmonyInput(triggerVal, state.system);
+      } else {
+        sideDraftModel = null;
+        sideLivePreview.innerHTML = '<span class="text-slate-300 text-xs">填写口诀或方位槽位...</span>';
+        return;
+      }
+      sideLivePreview.style.color = state.color;
+      sideLivePreview.innerHTML = renderHarmonyModelHTML(sideDraftModel, 1);
+    }
+
+    [sideTriggerInput, ...['sideBRoot', 'sideBAttr', 'sideBQualTop', 'sideBTop', 'sideBBottom', 'sideBDen'].map(id => document.getElementById(id))].forEach(el => {
+      el.addEventListener('input', updateSidePreview);
+    });
+
+    document.getElementById('sideSaveMapBtn').addEventListener('click', () => {
+      const triggerVal = sideTriggerInput.value.trim();
+      if (!sideDraftModel) return;
+
+      if (triggerVal) {
+        state.userMappings[triggerVal] = JSON.parse(JSON.stringify(sideDraftModel));
+      }
+
+      state.favorites.push({
+        alias: triggerVal || '',
+        model: JSON.parse(JSON.stringify(sideDraftModel))
+      });
+
+      persistUserLibrary();
+
+      sideTriggerInput.value = '';
+      document.getElementById('sideBRoot').value = '';
+      document.getElementById('sideBAttr').value = '';
+      document.getElementById('sideBQualTop').value = '';
+      document.getElementById('sideBTop').value = '';
+      document.getElementById('sideBBottom').value = '';
+      document.getElementById('sideBDen').value = '';
+      updateSidePreview();
+      renderFavoritesBar();
+      renderCustomMappingsList();
+    });
+
+    document.getElementById('addPureLineBtn').addEventListener('click', () => {
+      activateOneShotPlacement({ kind: 'extLine', head: null, lengthPx: 110 });
+    });
+    document.getElementById('addTonicLineBtn').addEventListener('click', () => {
+      activateOneShotPlacement({
+        kind: 'extLine',
+        head: { kind: 'single', preAcc: '', root: 'T', subRoman: '', top: '', bottom: '' },
+        lengthPx: 110
+      });
+    });
+
+    function getFormattedBarRange() {
+      const b1 = document.getElementById('barStartInput').value.trim();
+      const b2 = document.getElementById('barEndInput').value.trim();
+      if (b1 && b2) return `${b1}-${b2}`;
+      if (b1) return `${b1}`;
+      return '';
+    }
+
+    document.querySelectorAll('.form-tag-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const label = btn.dataset.form;
+        const bars = getFormattedBarRange();
+        const fullText = bars ? `${label} (${bars})` : label;
+        activateOneShotPlacement({ kind: 'text', text: fullText });
+      });
+    });
+
+    const phraseCustomInput = document.getElementById('phraseCustomInput');
+    document.querySelectorAll('.phrase-char-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        phraseCustomInput.value += btn.dataset.pchar;
+        phraseCustomInput.focus();
+      });
+    });
+
+    function triggerPlaceCustomPhrase() {
+      const pVal = phraseCustomInput.value.trim();
+      if (!pVal) {
+        phraseCustomInput.focus();
+        return;
+      }
+      const bars = getFormattedBarRange();
+      const fullText = bars ? `${pVal} (${bars})` : pVal;
+      activateOneShotPlacement({ kind: 'text', text: fullText });
+    }
+
+    document.getElementById('placePhraseBtn').addEventListener('click', triggerPlaceCustomPhrase);
+    phraseCustomInput.addEventListener('keydown', e => {
+      if (e.isComposing || e.keyCode===229) return; if (e.key === 'Enter') {
+        e.preventDefault();
+        triggerPlaceCustomPhrase();
+      }
+    });
+
+    document.getElementById('placeBarsOnlyBtn').addEventListener('click', () => {
+      const bars = getFormattedBarRange();
+      if (!bars) {
+        document.getElementById('barStartInput').focus();
+        return;
+      }
+      activateOneShotPlacement({ kind: 'text', text: `(${bars})` });
+    });
+
+    function activateOneShotPlacement(model, favIdx = -1) {
+      if(!editorPopover.classList.contains('hidden'))closeEditor();
+      preview(model);
+      state.pendingStampModel = JSON.parse(JSON.stringify(model));
+      state.activeFavoriteIdx = favIdx;
+      toggleStampMode(true);
+    }
+
+    document.getElementById('resetFavsBtn').addEventListener('click', () => {
+      state.favorites = JSON.parse(JSON.stringify(DEFAULT_FAVORITES));
+      persistUserLibrary();
+      renderFavoritesBar();
+    });
+
+    function renderCustomMappingsList() {
+      const section = document.getElementById('customMappingsSection');
+      const list = document.getElementById('customMappingsList');
+      const keys = Object.keys(state.userMappings || {});
+      if (keys.length === 0) {
+        section.classList.add('hidden');
+        return;
+      }
+      section.classList.remove('hidden');
+      list.innerHTML = '';
+      keys.forEach(k => {
+        const row = document.createElement('div');
+        row.className = 'flex items-center justify-between bg-indigo-50/50 border border-indigo-100 rounded px-2 py-1 text-xs';
+        row.innerHTML = `
+          <div class="flex items-center gap-1.5 truncate">
+            <code class="bg-white px-1 rounded text-indigo-700 font-semibold">${escapeHtml(k)}</code>
+            <span class="text-slate-400">→</span>
+            <span class="harmony-font font-bold text-slate-800">${renderHarmonyModelHTML(state.userMappings[k], 1)}</span>
+          </div>
+          <button type="button" class="del-map text-[10px] text-slate-400 hover:text-red-500 px-1" title="删除此条映射">✕</button>
+        `;
+        row.querySelector('.del-map').addEventListener('click', () => {
+          delete state.userMappings[k];
+          persistUserLibrary();
+          renderCustomMappingsList();
+        });
+        list.appendChild(row);
+      });
+    }
+
+    function renderFavoritesBar() {
+      const bar = document.getElementById('favoritesBar');
+      bar.innerHTML = '';
+      state.favorites.forEach((fav, idx) => {
+        const btn = document.createElement('div');
+        const isActive = state.stampMode && state.activeFavoriteIdx === idx;
+        btn.className = `group relative flex flex-col items-center justify-center px-2 py-1.5 min-h-[40px] rounded-md border text-sm cursor-pointer transition overflow-hidden ${
+          isActive
+            ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
+            : 'bg-white hover:bg-indigo-50 text-slate-800 border-slate-200'
+        }`;
+        btn.innerHTML = `
+          <span class="harmony-font font-bold leading-normal text-center">${renderHarmonyModelHTML(fav.model, 1)}</span>
+          ${fav.alias ? `<span class="text-[9px] opacity-60 leading-none mt-0.5 truncate max-w-full">${escapeHtml(fav.alias)}</span>` : ''}
+          <button type="button" class="del-fav opacity-0 group-hover:opacity-100 absolute top-0.5 right-1 text-[10px] hover:text-red-400" title="移除">✕</button>
+        `;
+        btn.addEventListener('click', (e) => {
+          if (e.target.classList.contains('del-fav')) {
+            state.favorites.splice(idx, 1);
+            if (state.activeFavoriteIdx >= state.favorites.length) state.activeFavoriteIdx = 0;
+            persistUserLibrary();
+            renderFavoritesBar();
+            return;
+          }
+          activateOneShotPlacement(fav.model, idx);
+        });
+        bar.appendChild(btn);
+      });
+    }
+
+    function toggleStampMode(forceVal) {
+      state.stampMode = typeof forceVal === 'boolean' ? forceVal : !state.stampMode;
+      const btn = document.getElementById('stampModeBtn');
+      if (state.stampMode) {
+        btn.className = 'px-2 py-0.5 rounded text-[11px] font-semibold border transition bg-indigo-600 border-indigo-600 text-white shadow-sm';
+        btn.textContent = '放置: 点谱面1次';
+        annotationsLayer.style.cursor = 'copy';
+      } else {
+        state.pendingStampModel = null;
+        state.activeFavoriteIdx = -1;
+        btn.className = 'px-2 py-0.5 rounded text-[11px] font-semibold border transition bg-white border-slate-300 text-slate-700 hover:bg-slate-100';
+        btn.textContent = '放置: 关';
+        annotationsLayer.style.cursor = 'text';
+      }
+      renderFavoritesBar();
+    }
+
+    // ==================== 9. 导出高清带批注 PDF ====================
+    // 在 100% 比例下测量浏览器排版，分别栅格化每个标记，保留原 PDF 页面。
+    async function labelImage(doc,ann){
+      const node=document.createElement('div');
+      node.className='ann-item harmony-font';
+      Object.assign(node.style,{position:'fixed',left:'0',top:'0',opacity:'0',pointerEvents:'none',fontSize:ann.fontSize+'px',color:ann.color});
+      node.innerHTML=renderHarmonyModelHTML(ann.model,1);
+      document.body.append(node);
+      try{
+        await document.fonts.ready;
+        const rect=node.getBoundingClientRect(),pad=4;
+        const img=document.createElement('canvas'),density=Math.min(4,15000/(rect.width+8));
+        img.width=Math.ceil((rect.width+8)*density);img.height=Math.ceil((rect.height+8)*density);
+        const c=img.getContext('2d');c.scale(density,density);c.translate(pad-rect.left,pad-rect.top);c.fillStyle=ann.color;
+        const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);
+        while(walker.nextNode()){
+          const t=walker.currentNode;if(!t.data.trim())continue;
+          const range=document.createRange();range.selectNodeContents(t);
+          const b=range.getBoundingClientRect(),s=getComputedStyle(t.parentElement);
+          c.font=s.fontStyle+' '+s.fontWeight+' '+s.fontSize+' '+s.fontFamily;
+          if('letterSpacing' in c)c.letterSpacing=s.letterSpacing==='normal'?'0px':s.letterSpacing;
+          const metrics=c.measureText(t.data);
+          const offset=(metrics.fontBoundingBoxAscent-metrics.fontBoundingBoxDescent)/2;
+          c.fillText(t.data,b.left,b.top+b.height/2+(Number.isFinite(offset)?offset:parseFloat(s.fontSize)*.34));
+        }
+        for(const el of node.querySelectorAll('.ext-line-bar,.ext-line-hook')){
+          const b=el.getBoundingClientRect();c.fillRect(b.x,b.y,b.width,b.height);
+        }
+        return {image:await doc.embedPng(img.toDataURL()),w:img.width/density,h:img.height/density,pad};
+      }finally{node.remove()}
+    }
+    async function exportAnnotatedPdf(){
+      if(!scoreKey)return alert('请先打开乐谱');
+      if(!window.PDFLib)return alert('请联网加载 PDF 导出组件');
+      if(!finishEntry()||$('exportPdfBtn').disabled)return;
+      const exportName=sourceName;
+      exportingDoc=state.pdfDoc;
+      const btn=$('exportPdfBtn');btn.disabled=true;btn.textContent='正在导出…';
+      const {PDFDocument,degrees}=PDFLib, {pdfBytes,pdfDoc,imageObj}=state;
+      const annotations=structuredClone(state.annotations),cache=new Map();
+      try{
+        const doc=pdfBytes?await PDFDocument.load(pdfBytes.slice(0)):await PDFDocument.create();
+        if(!pdfBytes){
+          const w=imageObj?.naturalWidth||820,h=imageObj?.naturalHeight||1060;
+          const bg=document.createElement('canvas'),scale=imageObj?1:3;
+          bg.width=w*scale;bg.height=h*scale;
+          if(imageObj)bg.getContext('2d').drawImage(imageObj,0,0);
+          else drawDemoStaff(bg.getContext('2d'),bg.width,bg.height,scale);
+          doc.addPage([w,h]).drawImage(await doc.embedPng(bg.toDataURL()),{x:0,y:0,width:w,height:h});
+        }
+        const pages=doc.getPages(),views=new Map();
+        for(const a of annotations){
+          const page=pages[a.page-1];
+          if(pdfDoc&&!views.has(a.page))views.set(a.page,(await pdfDoc.getPage(a.page)).getViewport({scale:1}));
+          const view=views.get(a.page);
+          const key=JSON.stringify([a.model,a.fontSize,a.color]);
+          if(!cache.has(key))cache.set(key,await labelImage(doc,a));
+          const {image,w,h,pad}=cache.get(key);
+          const left=a.nx*(view?.width??page.getWidth())-pad, bottom=a.ny*(view?.height??page.getHeight())+h-pad;
+          const [x,y]=view?view.convertToPdfPoint(left,bottom):[left,page.getHeight()-bottom];
+          const unit=view?Math.hypot(view.transform[0],view.transform[1]):1;
+          page.drawImage(image,{x,y,width:w/unit,height:h/unit,rotate:degrees(view?.rotation||0)});
+        }
+        download(new Blob([await doc.save()],{type:'application/pdf'}),'和声签-1.0-'+exportName.replace(/\.[^.]+$/,'')+'.pdf');
+      }catch(e){alert('导出失败。'+e.message)}
+      finally{
+        if(exportingDoc!==state.pdfDoc)exportingDoc?.destroy();
+        exportingDoc=null;btn.disabled=false;btn.textContent='导出高清 PDF';
+      }
+    }
+
+
+    // ==================== 10. 事件绑定 ====================
+    document.getElementById('fileInput').addEventListener('change', e => {handleFileUpload(e.target.files[0]); e.target.value=''});
+    document.getElementById('emptyFileInput').addEventListener('change', e => {handleFileUpload(e.target.files[0]); e.target.value=''});
+    document.getElementById('loadDemoBtn').addEventListener('click', loadDemoScore);
+    document.getElementById('emptyDemoBtn').addEventListener('click', loadDemoScore);
+
+    workspace.addEventListener('dragover', e => e.preventDefault());
+    workspace.addEventListener('drop', e => {
+      e.preventDefault();
+      if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+        handleFileUpload(e.dataTransfer.files[0]);
+      }
+    });
+
+    document.querySelectorAll('.sys-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.system = btn.dataset.system;
+        document.querySelectorAll('.sys-btn').forEach(b => {
+          b.className = b === btn
+            ? 'sys-btn px-2 py-1 rounded font-medium bg-white text-indigo-700 shadow-sm'
+            : 'sys-btn px-2 py-1 rounded font-medium text-slate-600 hover:text-slate-900';
+        });
+        if (!editorPopover.classList.contains('hidden') && currentEditorMode === 'smart') {
+          smartTextInput.dispatchEvent(new Event('input'));
+          refreshEditorPreview();
+
+        }
+        updateSidePreview();
+      });
+    });
+
+    document.querySelectorAll('.color-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.color = btn.dataset.color;
+        document.getElementById('customColorPicker').value = state.color;
+        document.querySelectorAll('.color-btn').forEach(b => b.classList.remove('ring-2', 'ring-offset-1'));
+        btn.classList.add('ring-2', 'ring-offset-1');
+      if(state.selectedId){selected().forEach(a=>a.color=state.color);renderAnnotations()}
+        refreshEditorPreview();
+        updateSidePreview();
+      });
+    });
+
+    document.getElementById('customColorPicker').addEventListener('input', e => {
+      state.color = e.target.value;
+      if(state.selectedId){selected().forEach(a=>a.color=state.color);renderAnnotations()}
+      refreshEditorPreview();
+      updateSidePreview();
+    });
+
+    document.getElementById('fontSizeInput').addEventListener('change', e => {
+      state.fontSize = Math.max(8, Math.min(72, parseInt(e.target.value, 10) || 18));
+      if(state.selectedId){selected().forEach(a=>a.fontSize=state.fontSize);renderAnnotations()}
+    });
+
+    document.getElementById('snapToggleBtn').addEventListener('click', function () {
+      state.snapEnabled = !state.snapEnabled;
+      this.textContent = `水平磁吸: ${state.snapEnabled ? '开' : '关'}`;
+      this.className = state.snapEnabled
+        ? 'px-2 py-1 rounded border text-xs font-medium transition bg-amber-50 border-amber-300 text-amber-800'
+        : 'px-2 py-1 rounded border text-xs font-medium transition bg-slate-100 border-slate-300 text-slate-600';
+    });
+
+    document.getElementById('zoomInBtn').addEventListener('click', () => applyZoom(state.scale + 0.15));
+    document.getElementById('zoomOutBtn').addEventListener('click', () => applyZoom(state.scale - 0.15));
+
+    $('pageNumber').onfocus=e=>e.target.select();
+    $('pageNumber').onblur=e=>{e.target.value=state.currentPage};
+    $('pageNumber').onkeydown=e=>{
+      if(e.isComposing)return;
+      if(e.key==='Escape'){e.target.blur();return}
+      if(e.key!=='Enter')return;
+      e.preventDefault();const value=e.target.value.trim(),n=Number(value);
+      if(!/^\d+$/.test(value)||n<1||n>state.totalPages){
+        alert('请输入 1 到 '+state.totalPages+' 之间的页码');e.target.select();return;
+      }
+      e.target.blur();go(n,true);
+    };
+    $('prevPageBtn').onclick=()=>go(state.currentPage-1);
+    $('nextPageBtn').onclick=()=>go(state.currentPage+1);
+
+    document.getElementById('tabSmartBtn').addEventListener('click', () => switchEditorTab('smart'));
+    document.getElementById('tabGridBtn').addEventListener('click', () => switchEditorTab('grid'));
+    document.getElementById('closePopoverBtn').addEventListener('click', () => closeEditor());
+
+    let autoLine=false;
+    smartTextInput.addEventListener('input', () => {
+      const val = smartTextInput.value.trim();
+      if(autoLine)attachExtLineChk.checked=false;
+      autoLine=val.endsWith('---')||val==='——';
+      if (val.endsWith('---') && val.length > 3) {
+        attachExtLineChk.checked = true;
+        currentBaseChordModel = parseHarmonyInput(val.slice(0, -3).trim(), state.system);
+      } else {
+        const parsed = parseHarmonyInput(val, state.system);
+        if (parsed.kind === 'extLine') {
+          attachExtLineChk.checked = true;
+          currentBaseChordModel = parsed.head || { kind: 'single', preAcc: '', root: '', subRoman: '', top: '', bottom: '' };
+        } else {
+          currentBaseChordModel = parsed;
+        }
+      }
+      populateGridFieldsFromBaseModel(currentBaseChordModel);
+      refreshEditorPreview();
+    });
+
+    smartTextInput.addEventListener('keydown', e => {
+      if (e.isComposing || e.keyCode===229) return; if (e.key === 'Enter') { e.preventDefault(); commitEditor(false); }
+      if (e.key === 'Tab') { e.preventDefault(); commitEditor(true); }
+      if (e.key === 'Escape') { closeEditor(); }
+    });
+
+    document.querySelectorAll('.quick-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        smartTextInput.value = btn.dataset.quick;
+        smartTextInput.dispatchEvent(new Event('input'));
+        smartTextInput.focus();
+      });
+    });
+
+    document.querySelectorAll('.grid-sub-btn').forEach(btn => {
+      btn.addEventListener('click', () => {switchGridSub(btn.dataset.gridSub);syncModelFromGrid()});
+    });
+
+    ['gridRootInput', 'gridSubRomanInput', 'gridTopInput', 'gridBottomInput', 'gridNumInput', 'gridDenInput', 'gridPopRootInput', 'gridPopAttrInput', 'gridPopQualTopInput', 'gridPopTopInput', 'gridPopBottomInput', 'gridPopBassInput'].forEach(id => {
+      const el = document.getElementById(id);
+      el.addEventListener('input', syncModelFromGrid);
+      el.addEventListener('keydown', e => {
+        if (e.isComposing || e.keyCode===229) return; if (e.key === 'Enter') { e.preventDefault(); commitEditor(false); }
+        if (e.key === 'Tab' && !e.shiftKey && (id === 'gridBottomInput' || id === 'gridDenInput' || id === 'gridPopBassInput')) {
+          e.preventDefault();
+          commitEditor(true);
+        }
+        if (e.key === 'Escape') { closeEditor(); }
+      });
+    });
+
+    let lastFocusedGridInput = document.getElementById('gridRootInput');
+    document.querySelectorAll('#gridInputPanel input').forEach(inp => {
+      inp.addEventListener('focus', () => { lastFocusedGridInput = inp; });
+    });
+    document.querySelectorAll('.sym-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (!lastFocusedGridInput) return;
+        const sym = btn.dataset.sym;
+        const start = lastFocusedGridInput.selectionStart ?? lastFocusedGridInput.value.length;
+        const val = lastFocusedGridInput.value;
+        lastFocusedGridInput.value = val.slice(0, start) + sym + val.slice(start);
+        lastFocusedGridInput.focus();
+        syncModelFromGrid();
+      });
+    });
+
+    document.getElementById('confirmBtn').addEventListener('click', () => commitEditor(false));
+    document.getElementById('confirmNextBtn').addEventListener('click', () => commitEditor(true));
+
+    document.getElementById('favCurrentBtn').addEventListener('click', () => {
+      const m = getComposedEditorModel();
+      if (!m) return;
+      const alias = currentEditorMode === 'smart' ? smartTextInput.value.trim() : '';
+      if (alias) {
+        state.userMappings[alias] = JSON.parse(JSON.stringify(m));
+      }
+      state.favorites.push({ alias, model: JSON.parse(JSON.stringify(m)) });
+      persistUserLibrary();
+      renderFavoritesBar();
+      renderCustomMappingsList();
+    });
+
+    document.getElementById('stampModeBtn').addEventListener('click', () => toggleStampMode());
+
+    // 全局键盘：Ctrl+C 复制，Ctrl+V 粘贴到鼠标指定位置
+    window.addEventListener('keydown',e=>{
+      if(e.isComposing||e.keyCode===229||['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)||!editorPopover.classList.contains('hidden'))return;
+      const mod=e.ctrlKey||e.metaKey,k=e.key.toLowerCase(),rows=selected();
+      if(!mod && !e.altKey && state.totalPages>1 && ['pageup','pagedown'].includes(k)){
+        e.preventDefault();go(state.currentPage+(k==='pageup'?-1:1));return;
+      }
+      if(mod && (k==='z'||k==='y')){
+        e.preventDefault();(k==='y'||e.shiftKey?$('forward'):$('back')).click();return;
+      }
+      if(k==='escape'){clearSelection();toggleStampMode(false);return}
+      if(mod && k==='a' && state.fileType){
+        e.preventDefault();picked=new Set(state.annotations.filter(a=>a.page===state.currentPage).map(a=>a.id));
+        state.selectedId=[...picked].pop()||null;updateSelectionVisualOnly();return;
+      }
+      if(mod && k==='c' && rows.length){
+        e.preventDefault();state.clipboardItem=structuredClone(rows);state.lastMouseNormPos=null;
+        $('clipboardToast').classList.remove('opacity-0');setTimeout(()=>$('clipboardToast').classList.add('opacity-0'),1800);return;
+      }
+      if(mod && k==='v' && state.clipboardItem && state.fileType){
+        e.preventDefault();const clip=state.clipboardItem, pos=state.lastMouseNormPos;
+        const group=clip.map(a=>[a,a.nx,a.ny]);
+        const dx=bound(group,1,pos?pos.nx-clip[0].nx:.06),dy=bound(group,2,pos?pos.ny-clip[0].ny:0);
+        const copies=structuredClone(clip).map(a=>({...a,nx:a.nx+dx,ny:a.ny+dy,id:crypto.randomUUID(),page:state.currentPage}));
+        picked=new Set(copies.map(a=>a.id));state.selectedId=copies[0].id;state.annotations.push(...copies);
+        state.clipboardItem=structuredClone(copies);state.lastMouseNormPos=null;renderAnnotations();return;
+      }
+      if(!rows.length)return;
+      if(k==='delete'||k==='backspace'){
+        e.preventDefault();state.annotations=state.annotations.filter(a=>!rows.includes(a));
+        picked.clear();state.selectedId=null;renderAnnotations();return;
+      }
+      const dir={arrowleft:[-1,0],arrowright:[1,0],arrowup:[0,-1],arrowdown:[0,1]}[k];
+      if(dir){
+        e.preventDefault();const step=e.shiftKey?.008:.0015, group=rows.map(a=>[a,a.nx,a.ny]);
+        const dx=bound(group,1,dir[0]*step),dy=bound(group,2,dir[1]*step);
+        rows.forEach(a=>{a.nx+=dx;a.ny+=dy});record('move'+state.selectedId);renderAnnotations();
+      }
+    });
+
+
+    function validate(data,pages){
+      const fail=()=>{throw Error('工程中的页码、批注或词库格式有误')};
+      function unit(u){if(!u||typeof u.root!=='string'||['top','bottom','preAcc','subRoman'].some(k=>u[k]!=null&&typeof u[k]!=='string'))fail()}
+      function check(m,d=0){
+        if(!m||d>8)fail();
+        switch(m.kind){
+          case 'text':if(typeof m.text!=='string')fail();break;
+          case 'single':case 'pop':unit(m);break;
+          case 'secDom':unit(m.num);unit(m.den);break;
+          case 'seq':if(!Array.isArray(m.items))fail();m.items.forEach(x=>check(x,d+1));break;
+          case 'extLine':if(!Number.isFinite(m.lengthPx)||m.lengthPx<=0)fail();if(m.head)check(m.head,d+1);break;
+          default:fail();
+        }
+      }
+      if(!Array.isArray(data.annotations))fail();
+      const ids=new Set();
+      for(const a of data.annotations){
+        if(!a||!Number.isInteger(a.page)||a.page<1||a.page>pages||![a.nx,a.ny].every(x=>Number.isFinite(x)&&x>=0&&x<=1)||
+          !Number.isFinite(a.fontSize)||a.fontSize<1||a.fontSize>144||!/^#[a-f0-9]{6}$/i.test(a.color)||
+          typeof a.id!=='string'||!/^[\w-]+$/.test(a.id)||ids.has(a.id))fail();
+        ids.add(a.id);check(a.model);
+      }
+      if(data.favorites!==undefined){if(!Array.isArray(data.favorites))fail();data.favorites.forEach(f=>check(f.model))}
+      if(data.userMappings!==undefined){
+        if(!data.userMappings||typeof data.userMappings!=='object'||Array.isArray(data.userMappings))fail();
+        Object.values(data.userMappings).forEach(x=>check(x));
+      }
+      if(data.key && ![...$('tonic').options].some(o=>o.value===data.key))fail();
+      if(data.mode && !['major','minor'].includes(data.mode))fail();
+    }
+    $('saveJsonBtn').onclick=()=>{
+      if(!scoreKey)return alert('请先打开乐谱');
+      if(!finishEntry())return;
+      const data={version:'1.0',scoreKey,sourceName,key:$('tonic').value,mode:$('mode').value,
+        annotations:state.annotations,favorites:state.favorites,userMappings:state.userMappings};
+      download(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),'和声签-1.0-'+sourceName+'.json');
+    };
+    $('jsonInput').onchange=async e=>{
+      const file=e.target.files[0];e.target.value='';
+      if(!file)return;
+      if(!scoreKey)return alert('请先打开对应的原始乐谱，再读工程。');
+      const before=scoreKey;
+      try{
+        const data=JSON.parse(await file.text());
+        if(before!==scoreKey)return;
+        if(data?.scoreKey && data.scoreKey!==scoreKey)throw Error('请打开对应原谱 '+data.sourceName);
+        validate(data,state.totalPages);
+        if(!finishEntry())return;
+        if(!confirm((data.scoreKey?'':'旧工程无法核对原谱，请确认一致。')+'导入 '+data.annotations.length+' 个批注并覆盖当前批注和同名映射、替换收藏？'))return;
+        clearSelection();toggleStampMode(false);
+        state.annotations=data.annotations;state.favorites=data.favorites??state.favorites;
+        state.userMappings={...state.userMappings,...data.userMappings};
+        if(data.key)$('tonic').value=data.key;if(data.mode)$('mode').value=data.mode;
+        persistUserLibrary();renderFavoritesBar();renderCustomMappingsList();renderAnnotations();saveDraft();
+      }catch(err){alert('读工程失败。'+err.message)}
+    };
+
+
+    document.getElementById('exportPdfBtn').addEventListener('click', exportAnnotatedPdf);
+
+    // 音高与音名字母分开保存，保留副属和弦及变化音的拼写。
+    const letters='CDEFGAB', natural=[0,2,4,5,7,9,11], mod=(x,n=12)=>(x%n+n)%n;
+    const alteration=s=>[...(s||'')].reduce((n,c)=>n+({'♭':-1,b:-1,'♯':1,'#':1}[c]||0),0);
+    function pitch(letter,acc){
+      const i=letters.indexOf(letter);
+      if(i<0||letter.length!==1)return null;
+      return {pc:mod(natural[i]+alteration(acc)),i};
+    }
+    const move=(n,steps,semitones)=>({pc:mod(n.pc+semitones),i:mod(n.i+steps,7)});
+    function spell(n){
+      const d=mod(n.pc-natural[n.i]+6)-6;
+      return letters[n.i]+(d<0?'♭':'♯').repeat(Math.abs(d))+(Math.floor((n.midi-d)/12)-1);
+    }
+    const major=[0,2,4,5,7,9,11],minor=[0,2,3,5,7,8,10];
+    const degreesMap={T:0,t:0,K:0,SII:1,sII:1,N:1,DTIII:2,dtIII:2,S:3,s:3,D:4,d:4,TSVI:5,tsVI:5,DVII:6,dVII:6};
+    function degreeOf(u,tonic,minorKey){
+      const name=u.root+(u.subRoman||''),symbol=name.replace(/[°ø+]$/,'');
+      const roman=['I','II','III','IV','V','VI','VII'].indexOf(symbol.toUpperCase());
+      const i=roman>=0?roman:degreesMap[symbol];
+      if(!Number.isInteger(i))return;
+      const scale=minorKey?minor:major;
+      let offset=scale[i];
+      if(symbol==='N')offset=1;
+      if(minorKey && i===6 && (/°|ø/.test(name)||symbol==='DVII'))offset=11;
+      if(u.preAcc==='♮')offset=mod(natural[(tonic.i+i)%7]-tonic.pc);
+      const root=move(tonic,i,offset+alteration(u.preAcc));
+      let quality=roman>=0?(symbol===symbol.toLowerCase()?'m':''):(minorKey?['m','dim','','m','','','dim']:['','m','m','','','m','dim'])[i];
+      // S/s 控制下属和弦的三音，七音继续取自目标调。
+      if(symbol==='S')quality='';
+      if(['s','d','t'].includes(symbol))quality='m';
+      if(symbol==='N'||(i===1&&u.preAcc==='♭'))quality='';
+      if(/[°ø]/.test(name))quality='dim';
+      if(name.endsWith('+'))quality='aug';
+      return {root,quality,name,i};
+    }
+    const intervals={'':[0,4,7],m:[0,3,7],dim:[0,3,6],aug:[0,4,8],sus2:[0,2,7],sus4:[0,5,7],
+      '7':[0,4,7,10],maj7:[0,4,7,11],m7:[0,3,7,10],mM7:[0,3,7,11],dim7:[0,3,6,9],
+      half:[0,3,6,10],aug7:[0,4,8,10],'6':[0,4,7,9],m6:[0,3,7,9],add9:[0,4,7,14],add2:[0,2,4,7],
+      '9':[0,4,7,10,14],maj9:[0,4,7,11,14],m9:[0,3,7,10,14],'11':[0,4,7,10,14,17],'13':[0,4,7,10,14,17,21]};
+    function voicing(m,variant=0){
+      if(!m||!['pop','single','secDom'].includes(m.kind))return;
+      const key=$('tonic').value;
+      let tonic=pitch(key[0],key.slice(1)),minorKey=$('mode').value==='minor';
+      const u=m.num||m,rawFig=(u.top||'')+(u.bottom||'');
+      const altered=m.kind!=='pop'&&readAlteredFigure(rawFig);
+      // 转位决定低音所在的和弦成员，升降号改变该成员的音高。
+      const fig=altered ? ({'56':'65','34':'43'}[altered.top]||altered.top) : rawFig;
+      let root,ints,bass,steps,inv=0;
+      if(m.kind==='pop'){
+        root=pitch(m.root,m.rootAcc);if(!root)return;
+        const changeTone=practicalAlteration(m.qualTop);
+        let q=(m.base||'')+(changeTone?'':m.qualTop||'');
+        q=({'°':'dim','+':'aug','ø':'half','m7♭5':'half','m♭5':'dim',M7:'maj7','°7':'dim7','ø7':'half','+7':'aug7'})[q]||q;
+        if(!q && fig==='6')q='6';
+        else if(fig && !(fig==='7'&&['half','dim7','aug7'].includes(q))){
+          if(!q && fig==='7')q='7';
+          else if(['65','43','42','2'].includes(fig)){
+            if(!q||q==='m')q+='7';
+            inv={'65':1,'43':2,'42':3,'2':3}[fig];
+          }else if(fig==='64')inv=2;else return;
+        }
+        ints=intervals[q];
+        if(changeTone){
+          if(!Array.isArray(ints)||!['','m','7','maj7','m7','9','maj9','m9'].includes(q))return;
+          const index=(Number(changeTone[1])-1)/2;
+          if(index>=ints.length)return;
+          ints=ints.slice();
+          ints[index]+=alteration(changeTone[0]);
+        }
+        steps=({sus2:[0,1,4],sus4:[0,3,4],add2:[0,1,2,4],6:[0,2,4,5],m6:[0,2,4,5]})[q];
+        if(m.bass){bass=pitch(m.bass,m.bassAcc);if(!bass)return}
+      }else{
+        if(m.den){
+          const target=degreeOf(m.den,tonic,minorKey);if(!target)return;
+          tonic=target.root;minorKey=target.quality==='m';
+        }
+        const d=degreeOf(u,tonic,minorKey);if(!d)return;
+        root=d.root;
+        const seventh=['9','7','65','43','42','2'].includes(fig);
+        if(!seventh&&!['','6','64'].includes(fig))return;
+        inv=({'6':1,'64':2,'65':1,'43':2,'42':3,'2':3})[fig]||0;
+        ints=[...intervals[d.quality]];
+        if(seventh){
+          let seventhSize=mod(tonic.pc+(minorKey?minor:major)[(d.i+6)%7]-root.pc);
+          if(d.i===4)seventhSize=10;
+          if(d.quality==='dim')seventhSize=d.name.includes('ø')?10:d.name.includes('°')?9:minorKey&&d.i===6?9:10;
+          ints.push(seventhSize);
+          if(fig==='9'){
+            const ninth=d.i===4?(minorKey?1:2):mod(tonic.pc+(minorKey?minor:major)[(d.i+1)%7]-root.pc);
+            ints.push(12+ninth);
+          }
+          if(altered){
+            // 九和弦的 2 作为九音简写，原始标记保留。
+            const index=({2:4,3:1,5:2,7:3,9:4})[altered.bottom[1]];
+            ints[index]+=alteration(altered.bottom[0]);
+            // 只排除真正重合的音高，隔八度的等音仍需分别显示。
+            if(new Set(ints).size!==ints.length)return;
+          }
+        }
+      }
+      if(!Array.isArray(ints)||inv>=ints.length)return;
+      const chord=ints.map((v,i)=>move(root,steps?.[i]??i*2,v));
+      bass=bass||chord[inv];
+      let low=36+bass.pc+(bass.pc<5?12:0);
+      const practical=m.kind==='pop';
+      // 仅实用和弦的开放示例沿用原先的重复音及音区。
+      if(practical && chord.length===3 && bass.pc===chord[1].pc && low+mod(root.pc-bass.pc)+12>71)low-=12;
+      const base={...bass,midi:low};
+      // 例如 Cm9(♭3) 的 E♭♭ 和 D 不能折叠到同一个琴键。
+      const sharedPitch=practical && new Set(chord.map(n=>n.pc)).size<chord.length;
+      const close=(!practical && fig==='9') || (sharedPitch && bass.pc===root.pc)
+        ?chord.map((n,i)=>({...n,midi:low+ints[i]}))
+        :[base,...chord.filter(n=>n.pc!==bass.pc)
+        .map(n=>({...n,midi:low+mod(n.pc-bass.pc)}))
+        .sort((a,b)=>a.midi-b.midi)];
+      if(sharedPitch && bass.pc!==root.pc){
+        const present=new Set(close.map(n=>n.i));
+        for(const n of chord){
+          if(present.has(n.i))continue;
+          let midi=low+mod(n.pc-bass.pc);
+          while(close.some(x=>x.midi===midi))midi+=12;
+          if(midi>71)return;
+          close.push({...n,midi});
+        }
+        close.sort((a,b)=>a.midi-b.midi);
+      }
+      if(close.length<2)return;
+      if(isCloseLayout(m,variant))return close;
+
+      // 优先上移三音。若与九音落在同一琴键，则改移五音。
+      const lift=close.findIndex((n,i)=>i>0 && n.midi+12<=71 && !close.some(x=>x.midi===n.midi+12));
+      if(lift<0)return close;
+      const open=close.slice(1).map(n=>n===close[lift]?{...n,midi:n.midi+12}:n);
+      if(practical && chord.length===3 && close.length===3){
+        const doubled=ints[2]===6?chord[1]:bass.pc===chord[2].pc?bass:root;
+        const doubledMidi=low+mod(doubled.pc-bass.pc)+12;
+        if(doubledMidi<=71 && !open.some(n=>n.midi===doubledMidi))open.push({...doubled,midi:doubledMidi});
+        else open.push({...bass,midi:low+12});
+      }
+      return [base,...open.sort((a,b)=>a.midi-b.midi)];
+    }
+    function isCloseLayout(model,variant){
+      return model.kind==='pop' ? variant%2===1 : variant%2===0;
+    }
+    for(const k of 'C G D A E B F♯ C♯ F B♭ E♭ A♭ D♭ G♭ C♭ G♯ D♯ A♯'.split(' '))$('tonic').add(new Option(k,k));
+    let shown=null,sounding=[],audioCtx,stepIndex=0,layout=0;
+    function play(notes,delay=0){
+      audioCtx??=new AudioContext();audioCtx.resume();
+      notes.forEach((n,i)=>{
+        const t=audioCtx.currentTime+i*delay,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+        o.type='triangle';o.frequency.value=440*2**((n-69)/12);
+        g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.085,t+.018);
+        g.gain.exponentialRampToValueAtTime(.0001,t+1.65);
+        o.connect(g).connect(audioCtx.destination);o.start(t);o.stop(t+1.7);
+      });
+    }
+    function preview(model,index=0,variant=0){
+      stepIndex=index;layout=variant;
+      shown=model;
+      const m=model?.kind==='extLine'?model.head:model,seq=m?.kind==='seq'?m.items:null;
+      $('steps').replaceChildren();
+      seq?.forEach((part,i)=>{
+        const b=document.createElement('button');b.className='hsbtn';b.textContent=modelToPlainString(part);
+        if(i===index)b.style.background='#dfe7ff';
+        b.onclick=()=>preview(model,i);$('steps').append(b);
+      });
+      let unit=restoreLegacyFigure(seq?seq[index]:m);
+      // 兼容旧版误存为古典标记的实用和弦，仅修正演示，不改写原批注。
+      if(unit?.kind==='single' && /[+＋−－-][359][)）]?$/.test((unit.root||'')+(unit.top||'')) && !unit.bottom){
+        const old=singlePartToPlain(unit);
+        const corrected=parseSingleClassicalToken(old);
+        if(corrected.bottom && (Object.hasOwn(degreesMap,corrected.root+corrected.subRoman)||/^[ivIV]+[°ø+]?$/.test(corrected.root))){
+          unit={kind:'single',...corrected};
+        }else{
+          unit=tryParsePracticalChord(old,'')||unit;
+        }
+      }
+      if(unit?.kind==='single' && /^[A-G](?:m|maj)?$/.test(unit.root) && unit.root!=='D' &&
+          !unit.subRoman && practicalAlteration(unit.bottom) && /^[79]$/.test(unit.top)){
+        unit=tryParsePracticalChord(singlePartToPlain(unit),'')||unit;
+      }
+      const notes=voicing(unit,layout);
+      const close=notes && isCloseLayout(unit,layout);
+      $('invert').title=notes?(close?'切换到开放排列':'切换到密集排列'):'';
+      $('invert').disabled=!notes||JSON.stringify(notes)===JSON.stringify(voicing(unit,layout+1));
+      sounding=notes?.map(n=>n.midi)||[];
+      $('listen').disabled=$('roll').disabled=!notes;
+      $('notes').textContent=notes?(close?'密集排列　':'开放排列　')+notes.map(spell).join('  ·  '):!unit||unit.kind==='single'&&!unit.root?'输入或点选和弦，例如 D7、V65、C/E':'该标记暂无排列示例';
+      const part=unit?.num||unit;
+      const lowered=notes && unit.kind!=='pop' && part.bottom==='♭3' && ['D','V'].includes(part.root) && !part.subRoman;
+      const common=lowered && unit.den && ['D','V'].includes(unit.den.root) && !unit.den.subRoman &&
+        !unit.den.preAcc && !part.preAcc && $('mode').value==='major';
+      $('theoryHint').textContent=lowered?'三音降低半音后，失去指向目标根音的导音。'+
+        (common?'这些音也构成 ii'+(part.top==='9'?'⁹':'⁷')+'，请结合上下文判断功能。':''):'';
+      if(notes && isAppliedSubdominant(unit)){
+        const local=degreeOf(unit.den,pitch($('tonic').value[0],$('tonic').value.slice(1)),$('mode').value==='minor');
+        if(local){
+          const tonicName=spell({...local.root,midi:60+local.root.pc}).replace(/-?\d+$/,'');
+          const quality=['S','IV'].includes(unit.num.root)?'大下属':'小下属';
+          $('theoryHint').textContent=local.quality==='dim'?'目标为减三和弦，仅按其根音演示。':
+            '以 '+tonicName+' 为临时主音，按'+(local.quality==='m'?'小调':'大调')+'背景演示'+quality+'。';
+        }
+      }
+      if(notes && unit.kind==='pop' && practicalAlteration(unit.qualTop)==='♭3' && unit.base==='m9'){
+        $('theoryHint').textContent='按原和弦三音再降半音演示。三音与九音相隔八度，保留各自拼写。';
+      }
+      if(notes && unit.kind!=='pop'){
+        const figure=readAlteredFigure((part.top||'')+(part.bottom||''));
+        const hints=[$('theoryHint').textContent];
+        if(figure?.bottom.endsWith('2'))hints.push('此处按变化九音 '+figure.bottom[0]+'9 演示，保留原标记 '+figure.bottom+'。');
+        if(figure && notes.length===5){
+          const third=notes.find(n=>n.i===mod(notes[0].i+2,7));
+          const ninth=notes.find(n=>n.i===mod(notes[0].i+1,7));
+          if(third && ninth && third.pc===ninth.pc)hints.push('三音 '+spell(third)+' 与九音 '+spell(ninth)+' 实际相隔八度，保留各自拼写。');
+        }
+        $('theoryHint').textContent=hints.filter(Boolean).join(' ');
+      }
+      let whites='',blacks='',x=0;
+      for(let n=36;n<72;n++){
+        const white=natural.includes(n%12),w=white?15:10,h=white?70:43,left=white?x:x-5;
+        const fill=n===sounding[0]?'#ed862a':sounding.includes(n)?'#4169df':white?'white':'#202942';
+        const key='<rect data-midi="'+n+'" x="'+left+'" y="1" width="'+w+'" height="'+h+'" rx="2" fill="'+fill+'" stroke="#8893aa" stroke-width=".65"/>';
+        if(white){whites+=key;x+=15}else blacks+=key;
+      }
+      $('piano').innerHTML=whites+blacks;
+    }
+    $('piano').onclick=e=>{if(e.target.dataset.midi)play([+e.target.dataset.midi])};
+    $('invert').onclick=()=>preview(shown,stepIndex,layout+1);
+    $('listen').onclick=()=>play(sounding);$('roll').onclick=()=>play(sounding,.25);
+    for(const id of ['tonic','mode'])$(id).onchange=()=>{preview(shown,stepIndex);saveDraft();$(id).blur()};
+
+    renderFavoritesBar();
+    renderCustomMappingsList();
+    updateSidePreview();
+    preview(null);
+  </script>
+</body>
+</html>
