@@ -10,6 +10,8 @@ host='127.0.0.1' if '--test' in sys.argv else next(addresses(),None)
 if not host:sys.exit('请连接受信任的家庭 Wi-Fi 后重新启动。')
 source=Path(__file__).resolve()
 html=source.parent.parent/'和声签-1.1.html' if '--unified' in sys.argv else source.with_name('index.html')
+if '--v12' in sys.argv:
+    html=source.parent.parent/'和声签-1.2.html'
 page=html.read_bytes()
 entry='/'+secrets.token_urlsafe(12)
 class App(BaseHTTPRequestHandler):
